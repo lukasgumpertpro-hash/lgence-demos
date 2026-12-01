@@ -6,6 +6,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: previews
+  cancel-in-progress: true
 jobs:
   shots:
     runs-on: ubuntu-latest
@@ -42,4 +45,5 @@ jobs:
           git config user.email "noreply@anthropic.com"
           git add previews
           git commit -m "Vorschaubilder aktualisiert" || exit 0
+          git pull --rebase origin main
           git push
