@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Juro Grillhaus – Arabische Grillspezialitäten in Memmingen</title>
+<meta name="description" content="Juro Grillhaus: Arabische Grillspezialitäten in Memmingen. 4,7 Sterne bei Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f2a24;--ink:#f6efe0;--muted:#b9c3b5;--card:#163a32;--accent:#d6a84a;--accent2:#c2552d}
+*{box-sizing:border-box;margin:0;padding:0} html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.05}
+a{color:inherit} img{display:block;max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.draft{background:#111;color:#fff;text-align:center;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:9px 16px;position:relative;z-index:20}
+.draft b{color:#ffd36e}
+nav{position:absolute;top:38px;left:0;right:0;z-index:10}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:18px}
+.logo{font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;color:#fff;text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:15px 28px;border-radius:999px;transition:transform .2s,box-shadow .2s;border:0;cursor:pointer}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.25)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid currentColor}
+nav .btn{padding:10px 20px;font-size:14px}
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:#222 url('https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rl6N5vAPcuL2mxwTUsis_dnCQ7fQZxdqCR-HUFpGsiJqP1W1090l6Gy-QEwjlmssemo5F5-S66smcFCbToqvGwf4C2QiNznXoFWKDLr3y8bh4rBma731MXcRIZUROlLRodZF_q=w1800-k-no') center/cover no-repeat}
+.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,42,36,.55),rgba(15,42,36,.95))}
+.hero .wrap{position:relative;z-index:2;padding-top:120px;padding-bottom:80px;width:100%}
+.kicker{display:inline-block;text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:600;color:var(--accent2);margin-bottom:18px}
+.hero h1{font-size:clamp(46px,7vw,92px);max-width:820px;margin-bottom:22px;animation:up .9s ease both}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:560px;opacity:.9;margin-bottom:34px;animation:up .9s .15s ease both}
+.cta{display:flex;gap:14px;flex-wrap:wrap;animation:up .9s .3s ease both}
+.rating{display:inline-flex;gap:10px;align-items:center;margin-top:34px;font-size:15px;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);padding:10px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.2)}
+.rating .s{color:#ffc83d;letter-spacing:2px}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+section{padding:96px 0}
+.label{text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:600;color:var(--accent);margin-bottom:12px}
+h2{font-size:clamp(34px,4.5vw,56px);margin-bottom:44px;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--card);border-radius:22px;padding:30px;transition:transform .3s,box-shadow .3s;position:relative}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.12)}
+.card .num{font-family:'Cormorant Garamond',Georgia,serif;font-size:15px;color:var(--accent);opacity:.8}
+.card h3{font-size:24px;margin:10px 0 8px} .card p{color:var(--muted);font-size:15px}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.about .photo{border-radius:26px;overflow:hidden;aspect-ratio:4/5;background:var(--card)}
+.about .photo img{width:100%;height:100%;object-fit:cover;transition:transform 6s}
+.about .photo:hover img{transform:scale(1.08)}
+.about p{font-size:18px;color:var(--muted)}
+.stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap}
+.stats b{font-family:'Cormorant Garamond',Georgia,serif;font-size:46px;color:var(--accent);display:block;line-height:1}
+.stats span{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:260px;gap:14px}
+.g{border-radius:18px;overflow:hidden;background:var(--card)} .g:nth-child(1){grid-row:span 2} .g:nth-child(5){grid-column:span 2}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .6s} .g:hover img{transform:scale(1.06)}
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.voice{background:var(--card);border-radius:22px;padding:30px} .voice .stars{color:#f5b301;letter-spacing:3px;margin-bottom:10px}
+.voice h3{font-size:22px;margin-bottom:8px} .voice p{color:var(--muted);font-size:15px}
+.src{margin-top:22px;font-size:13px;color:var(--muted)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+.info{background:var(--card);border-radius:26px;padding:38px}
+.info table{width:100%;border-collapse:collapse;margin-top:14px} .info td{padding:9px 0;border-bottom:1px solid rgba(127,127,127,.18)} .info td:last-child{text-align:right;font-weight:600}
+.info .line{display:flex;justify-content:space-between;gap:12px;padding:10px 0;font-size:17px}
+.info a{text-decoration:none;border-bottom:2px solid var(--accent2);font-weight:600}
+.map{border-radius:26px;overflow:hidden;min-height:380px;background:var(--card)} .map iframe{width:100%;height:100%;min-height:380px;border:0;filter:saturate(.85)}
+.final{text-align:center;padding:110px 0;background:var(--accent);color:#fff}
+.final h2{margin:0 auto 26px} .final .btn{background:#fff;color:var(--accent)}
+footer{padding:34px 0;font-size:13px;color:var(--muted)} footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s} .reveal.in{opacity:1;transform:none}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;display:none;gap:10px;flex-direction:column}
+.fab a{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#fff;text-decoration:none;font-size:24px;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+@media(max-width:860px){.about,.contact{grid-template-columns:1fr} .voices{grid-template-columns:1fr} .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:180px} .g:nth-child(5){grid-column:span 1} nav .btn{display:none} .fab{display:flex} section{padding:70px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+.hero h1{font-size:clamp(56px,8vw,110px)} .card{border:1px solid rgba(214,168,74,.35)}
+   .pattern{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='none' stroke='%23d6a84a' stroke-opacity='.18'%3E%3Cpath d='M30 0 L60 30 L30 60 L0 30Z'/%3E%3Ccircle cx='30' cy='30' r='10'/%3E%3C/g%3E%3C/svg%3E")}
+</style>
+</head>
+<body>
+<div class="draft">✨ <b>Unverbindlicher Entwurf</b>, erstellt von LGence für Juro Grillhaus</div>
+<nav><div class="wrap"><a class="logo" href="#">Juro</a><a class="btn" href="tel:+4983319848974">📞 08331 9848974</a></div></nav>
+<header class="hero">
+ <div class="wrap">
+  <div class="kicker">Arabische Küche am Stadion</div>
+  <h1>Vom Grill.<br>Mit Herz.</h1>
+  <p>Zartes Lamm, Kabab und Tikka vom Holzkohlegrill, dazu Reis, frische Salate und hausgemachtes Baklava. Familiär geführt, mitten im Grünen beim Tennisplatz.</p>
+  <div class="cta"><a class="btn" href="tel:+4983319848974">Tisch reservieren</a></div>
+  <div class="rating"><span class="s">★★★★★</span><b>4,7</b> bei Google · 59 Bewertungen</div>
+  
+ </div>
+</header>
+
+<section id="leistungen" class="pattern"><div class="wrap">
+ <div class="label reveal">Unser Angebot</div>
+ <h2 class="reveal">Das machen wir. Und zwar richtig.</h2>
+ <div class="grid"><div class="card reveal"><span class="num">01</span><h3>Kabab</h3><p>Saftiges Hackfleisch vom Grill, serviert mit Reis und Salat.</p></div><div class="card reveal"><span class="num">02</span><h3>Lamm &amp; Tikka</h3><p>Zart mariniert und auf den Punkt gegrillt.</p></div><div class="card reveal"><span class="num">03</span><h3>Für die Familie</h3><p>Großzügige Portionen zum Teilen, kinderfreundliche Umgebung.</p></div><div class="card reveal"><span class="num">04</span><h3>Baklava</h3><p>Hausgemacht, als süßer Abschluss.</p></div></div>
+</div></section>
+<section><div class="wrap about">
+ <div class="reveal"><div class="label">Über uns</div><h2>Wie bei Freunden zu Gast.</h2><p>Im Juro Grillhaus wird arabische Küche authentisch zubereitet und direkt an den Tisch gebracht. Im Sommer sitzt man draußen im Schatten mit Blick ins Grüne, und Parkplätze gibt es auch.</p>
+  <div class="stats"><div><b>4,7</b><span>Sterne</span></div><div><b>59</b><span>Bewertungen</span></div></div></div>
+ <div class="photo reveal"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ScfWmdJWGar28_2odflESk33KDgWm_pA6PdyEhFdPStJjF1UiANiEh9k4tVg8JaxQb1ummtPHvHogDkhFMZxfeK3hKGtIDQ5_cGQ_WCNcWwvhnQfpqSMfO0puM6dzLtEt4u9cWqEpcKdM3=w1000-k-no" alt="Juro Grillhaus" loading="lazy"></div>
+</div></section>
+<section style="padding-top:0"><div class="wrap"><div class="label reveal">Einblicke</div><h2 class="reveal">Ein paar Eindrücke.</h2><div class="gallery"><figure class="g reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ScfWmdJWGar28_2odflESk33KDgWm_pA6PdyEhFdPStJjF1UiANiEh9k4tVg8JaxQb1ummtPHvHogDkhFMZxfeK3hKGtIDQ5_cGQ_WCNcWwvhnQfpqSMfO0puM6dzLtEt4u9cWqEpcKdM3=w900-k-no" alt="Juro Grillhaus Foto 1" onerror="this.parentNode.remove()"></figure><figure class="g reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SL6o2MedonhmItt18AVjhW-corBIS8svBNhDcEmrQ3GnIDptI1yEf565kZZA9PW7LeKmdqlfOKNJFjpPn0jrQm1ogi1waYiYtWoaCH2TYnqX8rmQRX__UhNZ9oDp-MuytAy79PCER3kIg=w900-k-no" alt="Juro Grillhaus Foto 2" onerror="this.parentNode.remove()"></figure><figure class="g reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SeQRF3olDqb6gOSumyOk94_AVUqkF7bDbNlCtBThvVZRLolVHt1_4vdxGRN79eEW-Co8DX-ICXgHYqM98jEj1QjpSJKUflv-wWWOBlGyxjx5WafFiiq0tcSKRpcjv1Drm_elfH1PHFyQaC=w900-k-no" alt="Juro Grillhaus Foto 3" onerror="this.parentNode.remove()"></figure><figure class="g reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S_ZeuYFnycWohrBI-wYePjxFasVn3thPB6BDvZO0CD3ez6F_-I5KyLpiiCZT732w-ID9MBP5DEYjQYG7s-vboUYEJyxQA0ZGaxW3q6gDuNeY8eeRrxlrnoWnQr0KsGwyCxwABfFA=w900-k-no" alt="Juro Grillhaus Foto 4" onerror="this.parentNode.remove()"></figure></div></div></section>
+<section class="pattern"><div class="wrap">
+ <div class="label reveal">Kundenstimmen</div>
+ <h2 class="reveal">Was unsere Kunden sagen.</h2>
+ <div class="voices"><div class="voice reveal"><div class="stars">★★★★★</div><h3>Authentisch</h3><p>Gäste loben das echte arabische Essen und das zarte Fleisch.</p></div><div class="voice reveal"><div class="stars">★★★★★</div><h3>Großzügig</h3><p>Reichliche Portionen mit frischem Gemüse und schnellem Service.</p></div><div class="voice reveal"><div class="stars">★★★★★</div><h3>Familiär</h3><p>Ein freundliches Familienteam und eine schöne, ruhige Lage.</p></div></div>
+ <p class="src reveal">Sinngemäße Zusammenfassung der Google-Bewertungen, Stand Dezember 2026.</p>
+</div></section>
+<section id="kontakt"><div class="wrap">
+ <div class="label reveal">Kontakt & Anfahrt</div><h2 class="reveal">So finden Sie uns.</h2>
+ <div class="contact">
+  <div class="info reveal">
+   <div class="line"><span>Telefon</span><a href="tel:+4983319848974">08331 9848974</a></div>
+   <div class="line"><span>Adresse</span><span style="text-align:right">Am Stadion 3<br>87700 Memmingen</span></div>
+   <table><tr><td>Mo, Di, Do – So</td><td>16:00 – 21:00</td></tr><tr><td>Mi</td><td>Ruhetag</td></tr></table>
+  </div>
+  <div class="map reveal"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Juro%20Grillhaus%2C%20Am%20Stadion%203%2C%2087700%20Memmingen&z=15&output=embed" title="Karte"></iframe></div>
+ </div>
+</div></section>
+<section class="final"><div class="wrap"><h2>Wir freuen uns auf Sie.</h2><a class="btn" href="tel:+4983319848974">📞 08331 9848974</a></div></section>
+<footer><div class="wrap"><span>© 2026 Juro Grillhaus · Memmingen</span><span>Impressum · Datenschutz</span></div></footer>
+<div class="fab"><a href="tel:+4983319848974" style="background:var(--accent)" aria-label="Anrufen">📞</a></div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body></html>

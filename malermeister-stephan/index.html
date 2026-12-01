@@ -1,201 +1,125 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Malermeister Stephan – Malerarbeiten & Trockenbau in Rot an der Rot</title>
-<meta name="description" content="Malermeister Kevin Stephan aus Rot an der Rot: Innenanstrich, Fassade, Trockenbau. 5,0 Sterne bei Google.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Malermeister Stephan – Malermeister in Rot an der Rot</title>
+<meta name="description" content="Malermeister Stephan: Malermeister in Rot an der Rot. 5,0 Sterne bei Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --ink:#1d1b19; --paper:#f7f3ec; --muted:#6b645b;
-    --terra:#c8553d; --sage:#8aa58c; --sun:#e9b44c; --sky:#4f7cac;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
-  h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1}
-  a{color:inherit}
-  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
-
-  .draft{background:var(--ink);color:#fff;text-align:center;font-size:13px;padding:8px 16px}
-  .draft b{color:var(--sun)}
-
-  nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
-  .logo{font-family:Fraunces,serif;font-weight:800;font-size:22px;display:flex;align-items:center;gap:10px}
-  .logo i{display:inline-block;width:26px;height:26px;border-radius:50% 50% 50% 4px;background:conic-gradient(var(--terra),var(--sun),var(--sage),var(--sky),var(--terra))}
-  .btn{display:inline-block;background:var(--terra);color:#fff;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:999px;transition:transform .2s,box-shadow .2s}
-  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(200,85,61,.35)}
-  .btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
-  nav .btn{padding:10px 20px;font-size:14px}
-
-  .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:48px 0 80px}
-  .tag{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:600;background:#fff;padding:6px 14px;border-radius:999px;margin-bottom:22px}
-  .stars{color:var(--sun);letter-spacing:2px}
-  .hero h1{font-size:clamp(40px,6vw,72px);font-weight:800;margin-bottom:20px}
-  .hero h1 span{position:relative;white-space:nowrap}
-  .hero h1 span svg{position:absolute;left:-4%;bottom:-6px;width:108%;height:22px}
-  .hero p{font-size:19px;color:var(--muted);max-width:520px;margin-bottom:32px}
-  .cta{display:flex;gap:14px;flex-wrap:wrap}
-
-  .palette{position:relative;aspect-ratio:1;max-width:440px;justify-self:center;width:100%}
-  .swatch{position:absolute;border-radius:28px;box-shadow:0 20px 40px rgba(0,0,0,.12);display:flex;align-items:flex-end;padding:18px;color:#fff;font-weight:600;font-size:13px;transition:transform .4s}
-  .swatch:nth-child(1){background:var(--terra);inset:0 35% 35% 0;transform:rotate(-6deg)}
-  .swatch:nth-child(2){background:var(--sage);inset:20% 0 20% 40%;transform:rotate(5deg)}
-  .swatch:nth-child(3){background:var(--sun);inset:55% 30% 0 8%;transform:rotate(-2deg);color:var(--ink)}
-  .palette:hover .swatch:nth-child(1){transform:rotate(-10deg) translate(-8px,-8px)}
-  .palette:hover .swatch:nth-child(2){transform:rotate(9deg) translate(8px,0)}
-  .palette:hover .swatch:nth-child(3){transform:rotate(-5deg) translate(0,8px)}
-
-  section{padding:80px 0}
-  .kicker{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:600;color:var(--terra);margin-bottom:12px}
-  h2{font-size:clamp(32px,4vw,48px);margin-bottom:40px;max-width:640px}
-
-  .services{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-  .card{background:#fff;border-radius:24px;padding:28px;transition:transform .25s}
-  .card:hover{transform:translateY(-6px)}
-  .card .dot{width:44px;height:44px;border-radius:14px;margin-bottom:20px}
-  .card h3{font-size:22px;margin-bottom:8px}
-  .card p{color:var(--muted);font-size:15px}
-
-  .why{background:var(--ink);color:#fff;border-radius:36px;padding:64px}
-  .why h2{color:#fff}
-  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
-  .why-grid div{border-top:2px solid rgba(255,255,255,.2);padding-top:20px}
-  .why-grid b{font-family:Fraunces,serif;font-size:40px;color:var(--sun);display:block}
-  .why-grid p{color:rgba(255,255,255,.75)}
-
-  .voices{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .voice{background:#fff;border-radius:24px;padding:28px;border-left:6px solid var(--sage)}
-  .voice h3{font-size:20px;margin-bottom:8px}
-  .voice p{color:var(--muted);font-size:15px}
-  .src{margin-top:24px;font-size:14px;color:var(--muted)}
-
-  .contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
-  .info{background:#fff;border-radius:28px;padding:36px}
-  .info dl{display:grid;grid-template-columns:110px 1fr;gap:14px 12px;font-size:16px}
-  .info dt{color:var(--muted)}
-  .info dd a{font-weight:600;text-decoration:none;border-bottom:2px solid var(--sun)}
-  .hours{font-size:15px}
-
-  footer{padding:40px 0;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-
-  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
-  .reveal.in{opacity:1;transform:none}
-
-  .float-call{position:fixed;right:20px;bottom:20px;background:var(--terra);color:#fff;width:60px;height:60px;border-radius:50%;display:none;place-items:center;font-size:26px;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.25)}
-
-  @media (max-width:860px){
-    .hero,.contact{grid-template-columns:1fr}
-    .services{grid-template-columns:1fr 1fr}
-    .why-grid,.voices{grid-template-columns:1fr}
-    .why{padding:40px 28px}
-    nav .btn{display:none}
-    .float-call{display:grid}
-  }
-  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}*{transition:none!important}}
+:root{--bg:#f7f3ec;--ink:#1d1b19;--muted:#6b645b;--card:#ffffff;--accent:#c8553d;--accent2:#e9b44c}
+*{box-sizing:border-box;margin:0;padding:0} html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.05}
+a{color:inherit} img{display:block;max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.draft{background:#111;color:#fff;text-align:center;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:9px 16px;position:relative;z-index:20}
+.draft b{color:#ffd36e}
+nav{position:absolute;top:38px;left:0;right:0;z-index:10}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:18px}
+.logo{font-family:Fraunces,Georgia,serif;font-size:26px;color:#fff;text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:15px 28px;border-radius:999px;transition:transform .2s,box-shadow .2s;border:0;cursor:pointer}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.25)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid currentColor}
+nav .btn{padding:10px 20px;font-size:14px}
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:#222 url('https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QUQksP1A_dvQBvbMkINz6MqtP9EgDwMKbpiXzUEx1wQ1AiJ-wRGuzAfhFfBIcERUcGvIWg081oo9jfbgA21FmQJclKTD8iUQEEj5aORpDq-se_fAMVE4FREHIfBBl95z7NIWQQCw=w1800-k-no') center/cover no-repeat}
+.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(29,27,25,.9),rgba(29,27,25,.4))}
+.hero .wrap{position:relative;z-index:2;padding-top:120px;padding-bottom:80px;width:100%}
+.kicker{display:inline-block;text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:600;color:var(--accent2);margin-bottom:18px}
+.hero h1{font-size:clamp(46px,7vw,92px);max-width:820px;margin-bottom:22px;animation:up .9s ease both}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:560px;opacity:.9;margin-bottom:34px;animation:up .9s .15s ease both}
+.cta{display:flex;gap:14px;flex-wrap:wrap;animation:up .9s .3s ease both}
+.rating{display:inline-flex;gap:10px;align-items:center;margin-top:34px;font-size:15px;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);padding:10px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.2)}
+.rating .s{color:#ffc83d;letter-spacing:2px}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+section{padding:96px 0}
+.label{text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:600;color:var(--accent);margin-bottom:12px}
+h2{font-size:clamp(34px,4.5vw,56px);margin-bottom:44px;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--card);border-radius:22px;padding:30px;transition:transform .3s,box-shadow .3s;position:relative}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.12)}
+.card .num{font-family:Fraunces,Georgia,serif;font-size:15px;color:var(--accent);opacity:.8}
+.card h3{font-size:24px;margin:10px 0 8px} .card p{color:var(--muted);font-size:15px}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.about .photo{border-radius:26px;overflow:hidden;aspect-ratio:4/5;background:var(--card)}
+.about .photo img{width:100%;height:100%;object-fit:cover;transition:transform 6s}
+.about .photo:hover img{transform:scale(1.08)}
+.about p{font-size:18px;color:var(--muted)}
+.stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap}
+.stats b{font-family:Fraunces,Georgia,serif;font-size:46px;color:var(--accent);display:block;line-height:1}
+.stats span{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:260px;gap:14px}
+.g{border-radius:18px;overflow:hidden;background:var(--card)} .g:nth-child(1){grid-row:span 2} .g:nth-child(5){grid-column:span 2}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .6s} .g:hover img{transform:scale(1.06)}
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.voice{background:var(--card);border-radius:22px;padding:30px} .voice .stars{color:#f5b301;letter-spacing:3px;margin-bottom:10px}
+.voice h3{font-size:22px;margin-bottom:8px} .voice p{color:var(--muted);font-size:15px}
+.src{margin-top:22px;font-size:13px;color:var(--muted)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+.info{background:var(--card);border-radius:26px;padding:38px}
+.info table{width:100%;border-collapse:collapse;margin-top:14px} .info td{padding:9px 0;border-bottom:1px solid rgba(127,127,127,.18)} .info td:last-child{text-align:right;font-weight:600}
+.info .line{display:flex;justify-content:space-between;gap:12px;padding:10px 0;font-size:17px}
+.info a{text-decoration:none;border-bottom:2px solid var(--accent2);font-weight:600}
+.map{border-radius:26px;overflow:hidden;min-height:380px;background:var(--card)} .map iframe{width:100%;height:100%;min-height:380px;border:0;filter:saturate(.85)}
+.final{text-align:center;padding:110px 0;background:var(--accent);color:#fff}
+.final h2{margin:0 auto 26px} .final .btn{background:#fff;color:var(--accent)}
+footer{padding:34px 0;font-size:13px;color:var(--muted)} footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s} .reveal.in{opacity:1;transform:none}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;display:none;gap:10px;flex-direction:column}
+.fab a{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#fff;text-decoration:none;font-size:24px;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+@media(max-width:860px){.about,.contact{grid-template-columns:1fr} .voices{grid-template-columns:1fr} .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:180px} .g:nth-child(5){grid-column:span 1} nav .btn{display:none} .fab{display:flex} section{padding:70px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+.swatches{display:flex;gap:10px;margin-top:28px}.swatches i{width:44px;height:44px;border-radius:12px 12px 12px 3px;display:block;box-shadow:0 6px 16px rgba(0,0,0,.25)}
 </style>
 </head>
 <body>
+<div class="draft">✨ <b>Unverbindlicher Entwurf</b>, erstellt von LGence für Malermeister Stephan</div>
+<nav><div class="wrap"><a class="logo" href="#">Stephan</a><a class="btn" href="tel:+491603010507">📞 0160 3010507</a></div></nav>
+<header class="hero">
+ <div class="wrap">
+  <div class="kicker">Meisterbetrieb in Rot an der Rot</div>
+  <h1>Farbe,<br>die bleibt.</h1>
+  <p>Malerarbeiten, Fassade und Trockenbau vom Meister. Sauber abgeklebt, ehrlich beraten, pünktlich fertig.</p>
+  <div class="cta"><a class="btn" href="tel:+491603010507">Jetzt anrufen</a><a class="btn ghost" href="https://wa.me/491603010507" target="_blank" rel="noopener">WhatsApp</a></div>
+  <div class="rating"><span class="s">★★★★★</span><b>5,0</b> bei Google · 19 Bewertungen</div>
+  <div class="swatches"><i style="background:#c8553d"></i><i style="background:#8aa58c"></i><i style="background:#e9b44c"></i><i style="background:#4f7cac"></i></div>
+ </div>
+</header>
 
-<div class="draft">✨ <b>Unverbindlicher Entwurf</b> – erstellt von LGence für Malermeister Stephan</div>
-
-<div class="wrap">
-  <nav>
-    <div class="logo"><i></i>Malermeister Stephan</div>
-    <a class="btn" href="tel:+491603010507">Jetzt anrufen</a>
-  </nav>
-
-  <header class="hero">
-    <div>
-      <div class="tag"><span class="stars">★★★★★</span> 5,0 bei Google · 19 Bewertungen</div>
-      <h1>Farbe, die <span>bleibt.<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M2 14 C 50 4, 120 4, 198 12" stroke="#e9b44c" stroke-width="7" fill="none" stroke-linecap="round"/></svg></span></h1>
-      <p>Malerarbeiten, Fassade und Trockenbau vom Meister aus Rot an der Rot. Sauber abgeklebt, ehrlich beraten, pünktlich fertig.</p>
-      <div class="cta">
-        <a class="btn" href="tel:+491603010507">0160 3010507</a>
-        <a class="btn ghost" href="#leistungen">Leistungen ansehen</a>
-      </div>
-    </div>
-    <div class="palette" aria-hidden="true">
-      <div class="swatch">Terrakotta</div>
-      <div class="swatch">Salbei</div>
-      <div class="swatch">Sonnengelb</div>
-    </div>
-  </header>
-</div>
-
-<section id="leistungen">
-  <div class="wrap">
-    <div class="kicker reveal">Leistungen</div>
-    <h2 class="reveal">Vom ersten Strich bis zur letzten Kante.</h2>
-    <div class="services">
-      <div class="card reveal"><div class="dot" style="background:var(--terra)"></div><h3>Innenanstrich</h3><p>Wohnräume, Treppenhäuser und Büros – mit sorgfältigem Abkleben und sauberem Finish.</p></div>
-      <div class="card reveal"><div class="dot" style="background:var(--sage)"></div><h3>Fassade</h3><p>Anstrich und Reparatur von Fassaden, auch bei größeren Schäden.</p></div>
-      <div class="card reveal"><div class="dot" style="background:var(--sun)"></div><h3>Trockenbau</h3><p>Wände, Decken und Spachtelarbeiten – alles aus einer Hand.</p></div>
-      <div class="card reveal"><div class="dot" style="background:var(--sky)"></div><h3>Beratung</h3><p>Farben, Materialien und Optionen – ehrlich erklärt, passend zu Ihrem Raum.</p></div>
-    </div>
+<section id="leistungen" class=""><div class="wrap">
+ <div class="label reveal">Unser Angebot</div>
+ <h2 class="reveal">Das machen wir. Und zwar richtig.</h2>
+ <div class="grid"><div class="card reveal"><span class="num">01</span><h3>Innenanstrich</h3><p>Wohnräume, Treppenhäuser und Büros, sorgfältig abgeklebt und sauber gestrichen.</p></div><div class="card reveal"><span class="num">02</span><h3>Fassade</h3><p>Anstrich und Reparatur, auch bei größeren Schäden.</p></div><div class="card reveal"><span class="num">03</span><h3>Trockenbau &amp; Spachteln</h3><p>Wände und Decken, alles aus einer Hand.</p></div><div class="card reveal"><span class="num">04</span><h3>Beratung</h3><p>Farben, Materialien und Optionen, ehrlich erklärt.</p></div></div>
+</div></section>
+<section><div class="wrap about">
+ <div class="reveal"><div class="label">Über uns</div><h2>Ein Ansprechpartner. Vom Angebot bis zur Übergabe.</h2><p>Malermeister Kevin Stephan nimmt sich Zeit für die Planung, erklärt Optionen und hilft auch kurzfristig. 19 Google-Bewertungen, alle mit 5 Sternen.</p>
+  <div class="stats"><div><b>5,0</b><span>Sterne</span></div><div><b>19</b><span>Bewertungen</span></div></div></div>
+ <div class="photo reveal"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sy3rMLjAQmH8tN3DCYHnvg-05lFF8UWGeADsNM7u_7aGH5mNZWEN6kcnpCMWTqg97t2EfENmeSowqUEpOQrFZjN-7zj965Xc_T4XPHk_PHeaifgbhaW22jNUHxMCXx469UMhecUA=w1000-k-no" alt="Malermeister Stephan" loading="lazy"></div>
+</div></section>
+<section style="padding-top:0"><div class="wrap"><div class="label reveal">Einblicke</div><h2 class="reveal">Ein paar Eindrücke.</h2><div class="gallery"><figure class="g reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sy3rMLjAQmH8tN3DCYHnvg-05lFF8UWGeADsNM7u_7aGH5mNZWEN6kcnpCMWTqg97t2EfENmeSowqUEpOQrFZjN-7zj965Xc_T4XPHk_PHeaifgbhaW22jNUHxMCXx469UMhecUA=w900-k-no" alt="Malermeister Stephan Foto 1" onerror="this.parentNode.remove()"></figure><figure class="g reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TeirlIFRtrh7WhZzfBf06il6OXCMYK86A8Bc_ZTvCp22deet1foMTibZtk0AnqkmgfWuOtrQ7ry3uycu40C-kRaUc2t2Fmvt3QU05fLwFIxFxAJ2jZ5zUMnxcWB8YvDeiQknnr=w900-k-no" alt="Malermeister Stephan Foto 2" onerror="this.parentNode.remove()"></figure><figure class="g reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qwr8v2IccNoMBXzZOYo3D0xh4-7k5npMPM84KTjvYACVQJYEmwiM0YKfdiWj6_tvtZsiNpDaJhevVFeA1HK50Sv8SOoD8W4OHRxx2iYRHRcpEi7JT5-RzgOVuYB4Tgu3Bd3dae=w900-k-no" alt="Malermeister Stephan Foto 3" onerror="this.parentNode.remove()"></figure><figure class="g reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TGdAD8NE8LOAcW2AsvTQMVc0itnje-7iN7rShMe1-y55AjczPXb8uMx0B5f7Iuo2XPvVTQ6xUHvZcgjPElrD6MxFn2Ph6KIC-XiFuLSrZdf_MjczwZpvE_i40WmlNyH_4u06s=w900-k-no" alt="Malermeister Stephan Foto 4" onerror="this.parentNode.remove()"></figure></div></div></section>
+<section class=""><div class="wrap">
+ <div class="label reveal">Kundenstimmen</div>
+ <h2 class="reveal">Was unsere Kunden sagen.</h2>
+ <div class="voices"><div class="voice reveal"><div class="stars">★★★★★</div><h3>Zuverlässig &amp; pünktlich</h3><p>Mehrere Kunden loben, dass alles reibungslos und schnell lief.</p></div><div class="voice reveal"><div class="stars">★★★★★</div><h3>Sauberes Arbeiten</h3><p>Genaues Abkleben und ein ordentlicher Abschluss, auch in Büroräumen.</p></div><div class="voice reveal"><div class="stars">★★★★★</div><h3>Ehrliche Beratung</h3><p>Kunden schätzen die kompetente, ehrliche Beratung schon in der Planung.</p></div></div>
+ <p class="src reveal">Sinngemäße Zusammenfassung der Google-Bewertungen, Stand Dezember 2026.</p>
+</div></section>
+<section id="kontakt"><div class="wrap">
+ <div class="label reveal">Kontakt & Anfahrt</div><h2 class="reveal">So finden Sie uns.</h2>
+ <div class="contact">
+  <div class="info reveal">
+   <div class="line"><span>Telefon</span><a href="tel:+491603010507">0160 3010507</a></div>
+   <div class="line"><span>Adresse</span><span style="text-align:right">Hangweg 5<br>88430 Rot an der Rot</span></div>
+   <table><tr><td>Mo – Sa</td><td>7:00 – 18:00</td></tr><tr><td>So</td><td>geschlossen</td></tr></table>
   </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="why reveal">
-      <div class="kicker">Warum Stephan</div>
-      <h2>Ein Ansprechpartner. Vom Angebot bis zur Übergabe.</h2>
-      <div class="why-grid">
-        <div><b>5,0</b><p>Sterne-Durchschnitt aus 19 Google-Bewertungen.</p></div>
-        <div><b>Meister</b><p>Meisterbetrieb mit persönlicher Betreuung durch Kevin Stephan.</p></div>
-        <div><b>Mo–Sa</b><p>Erreichbar von 7 bis 18 Uhr – auch kurzfristig.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="kicker reveal">Kundenstimmen</div>
-    <h2 class="reveal">Was Kunden immer wieder hervorheben.</h2>
-    <div class="voices">
-      <div class="voice reveal"><h3>Zuverlässig & pünktlich</h3><p>Mehrere Kunden loben, dass Termine eingehalten werden und alles reibungslos und schnell abläuft.</p></div>
-      <div class="voice reveal"><h3>Sauberes Arbeiten</h3><p>Genaues Abkleben und ein ordentliches Ergebnis – auch in Büroräumen – werden besonders betont.</p></div>
-      <div class="voice reveal"><h3>Ehrliche Beratung</h3><p>Kunden schätzen, dass sich Herr Stephan Zeit nimmt, Optionen erklärt und auch kurzfristig hilft.</p></div>
-    </div>
-    <p class="src reveal">Zusammenfassung der Google-Bewertungen (Stand: November 2026).</p>
-  </div>
-</section>
-
-<section id="kontakt">
-  <div class="wrap contact">
-    <div class="reveal">
-      <div class="kicker">Kontakt</div>
-      <h2>Ihr Projekt? Einfach anrufen.</h2>
-      <a class="btn" href="tel:+491603010507">Jetzt anrufen</a>
-    </div>
-    <div class="info reveal">
-      <dl>
-        <dt>Telefon</dt><dd><a href="tel:+491603010507">0160 3010507</a></dd>
-        <dt>Adresse</dt><dd>Hangweg 5<br>88430 Rot an der Rot</dd>
-        <dt>Zeiten</dt><dd class="hours">Mo–Sa: 7:00–18:00 Uhr<br>So: geschlossen</dd>
-      </dl>
-    </div>
-  </div>
-</section>
-
-<div class="wrap">
-  <footer>
-    <span>© 2026 Malermeister Stephan · Rot an der Rot</span>
-    <span>Impressum · Datenschutz</span>
-  </footer>
-</div>
-
-<a class="float-call" href="tel:+491603010507" aria-label="Anrufen">📞</a>
-
+  <div class="map reveal"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Malermeister%20Stephan%2C%20Hangweg%205%2C%2088430%20Rot%20an%20der%20Rot&z=15&output=embed" title="Karte"></iframe></div>
+ </div>
+</div></section>
+<section class="final"><div class="wrap"><h2>Wir freuen uns auf Sie.</h2><a class="btn" href="tel:+491603010507">📞 0160 3010507</a></div></section>
+<footer><div class="wrap"><span>© 2026 Malermeister Stephan · Rot an der Rot</span><span>Impressum · Datenschutz</span></div></footer>
+<div class="fab"><a href="tel:+491603010507" style="background:var(--accent)" aria-label="Anrufen">📞</a><a href="https://wa.me/491603010507" style="background:#25d366" aria-label="WhatsApp">💬</a></div>
 <script>
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-  }), {threshold:.15});
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
-</body>
-</html>
+</body></html>
