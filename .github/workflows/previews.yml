@@ -1,0 +1,45 @@
+name: Vorschaubilder
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['previews/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm i playwright@1.47.2 && npx playwright install --with-deps chromium
+      - name: Screenshots
+        run: |
+          cat > shot.mjs <<'EOF'
+          import { chromium } from 'playwright';
+          import fs from 'fs';
+          const dirs = fs.readdirSync('.').filter(d => fs.existsSync(`${d}/index.html`) && !d.startsWith('.'));
+          fs.mkdirSync('previews', { recursive: true });
+          const b = await chromium.launch();
+          for (const d of dirs) {
+            const p = await b.newPage({ viewport: { width: 1280, height: 800 }, deviceScaleFactor: 1 });
+            await p.goto(`file://${process.cwd()}/${d}/index.html`, { waitUntil: 'networkidle' }).catch(()=>{});
+            await p.waitForTimeout(2500);
+            await p.screenshot({ path: `previews/${d}.jpg`, type: 'jpeg', quality: 80 });
+            const m = await b.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
+            await m.goto(`file://${process.cwd()}/${d}/index.html`, { waitUntil: 'networkidle' }).catch(()=>{});
+            await m.waitForTimeout(2500);
+            await m.screenshot({ path: `previews/${d}-mobile.jpg`, type: 'jpeg', quality: 75 });
+            await p.close(); await m.close();
+          }
+          await b.close();
+          EOF
+          node shot.mjs
+      - name: Commit
+        run: |
+          git config user.name "LGence Bot"
+          git config user.email "noreply@anthropic.com"
+          git add previews
+          git commit -m "Vorschaubilder aktualisiert" || exit 0
+          git push
