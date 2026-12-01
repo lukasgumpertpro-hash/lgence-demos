@@ -36,7 +36,7 @@ nav .btn{padding:10px 20px;font-size:14px}
 section{padding:96px 0}
 .label{text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:600;color:var(--accent);margin-bottom:12px}
 h2{font-size:clamp(34px,4.5vw,56px);margin-bottom:44px;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px} .grid.n6{grid-template-columns:repeat(3,1fr)} @media(max-width:1000px){.grid,.grid.n6{grid-template-columns:1fr 1fr}} @media(max-width:560px){.grid,.grid.n6{grid-template-columns:1fr}}
 .card{background:var(--card);border-radius:22px;padding:30px;transition:transform .3s,box-shadow .3s;position:relative}
 .card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.12)}
 .card .num{font-family:'Bebas Neue',Impact,sans-serif;font-size:15px;color:var(--accent);opacity:.8}
@@ -82,7 +82,7 @@ footer{padding:34px 0;font-size:13px;color:var(--muted)} footer .wrap{display:fl
  <div class="wrap">
   <div class="kicker">Barbershop · Biberacher Altstadt</div>
   <h1>Frischer Schnitt.<br>Sauberer Bart.</h1>
-  <p>Klassische Herrenschnitte, Fades und Bartpflege mitten in der Biberacher Altstadt. Ohne Termin vorbeikommen, Platz nehmen, gut aussehen.</p>
+  <p>Klassische Herrenschnitte, Fades und Bartpflege mitten in der Biberacher Altstadt. Platz nehmen, zurücklehnen, gut aussehen.</p>
   <div class="cta"><a class="btn" href="tel:+4973515770845">Jetzt anrufen</a></div>
   <div class="rating"><span class="s">★★★★★</span><b>4,9</b> bei Google · 276 Bewertungen</div>
   
@@ -92,7 +92,7 @@ footer{padding:34px 0;font-size:13px;color:var(--muted)} footer .wrap{display:fl
 <section id="leistungen" class=""><div class="wrap">
  <div class="label reveal">Unser Angebot</div>
  <h2 class="reveal">Das machen wir. Und zwar richtig.</h2>
- <div class="grid"><div class="card reveal"><span class="num">01</span><h3>Haarschnitt</h3><p>Klassisch oder modern, Fade, Undercut oder Kurzhaar, so wie du ihn willst.</p></div><div class="card reveal"><span class="num">02</span><h3>Bart &amp; Konturen</h3><p>Bart trimmen, Konturen ziehen und in Form bringen.</p></div><div class="card reveal"><span class="num">03</span><h3>Nassrasur</h3><p>Traditionelle Rasur mit dem Messer für ein glattes Finish.</p></div><div class="card reveal"><span class="num">04</span><h3>Styling</h3><p>Waschen, Föhnen und das passende Produkt für zuhause.</p></div></div>
+ <div class="grid n4"><div class="card reveal"><span class="num">01</span><h3>Haarschnitt</h3><p>Klassisch oder modern, Fade, Undercut oder Kurzhaar, so wie du ihn willst.</p></div><div class="card reveal"><span class="num">02</span><h3>Bart &amp; Konturen</h3><p>Bart trimmen, Konturen ziehen und in Form bringen.</p></div><div class="card reveal"><span class="num">03</span><h3>Nassrasur</h3><p>Traditionelle Rasur mit dem Messer für ein glattes Finish.</p></div><div class="card reveal"><span class="num">04</span><h3>Waschen &amp; Styling</h3><p>Der letzte Schliff, damit alles sitzt.</p></div></div>
 </div></section>
 <section><div class="wrap about">
  <div class="reveal"><div class="label">Über uns</div><h2>Sechs Tage die Woche für dich da.</h2><p>Mitten in der Karpfengasse, mitten in der Stadt. Mit fast 300 Bewertungen und einem Schnitt von 4,9 Sternen gehört der Barber Shop BC zu den beliebtesten Adressen für Männer in Biberach.</p>

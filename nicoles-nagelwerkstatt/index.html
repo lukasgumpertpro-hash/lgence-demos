@@ -36,7 +36,7 @@ nav .btn{padding:10px 20px;font-size:14px}
 section{padding:96px 0}
 .label{text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:600;color:var(--accent);margin-bottom:12px}
 h2{font-size:clamp(34px,4.5vw,56px);margin-bottom:44px;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px} .grid.n6{grid-template-columns:repeat(3,1fr)} @media(max-width:1000px){.grid,.grid.n6{grid-template-columns:1fr 1fr}} @media(max-width:560px){.grid,.grid.n6{grid-template-columns:1fr}}
 .card{background:var(--card);border-radius:22px;padding:30px;transition:transform .3s,box-shadow .3s;position:relative}
 .card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.12)}
 .card .num{font-family:'DM Serif Display',Georgia,serif;font-size:15px;color:var(--accent);opacity:.8}
@@ -91,7 +91,7 @@ footer{padding:34px 0;font-size:13px;color:var(--muted)} footer .wrap{display:fl
 <section id="leistungen" class=""><div class="wrap">
  <div class="label reveal">Unser Angebot</div>
  <h2 class="reveal">Das machen wir. Und zwar richtig.</h2>
- <div class="grid"><div class="card reveal"><span class="num">01</span><h3>Gelnägel</h3><p>Langlebig, makellos und sauber gearbeitet.</p></div><div class="card reveal"><span class="num">02</span><h3>Modellage &amp; Auffüllen</h3><p>Für dauerhaft schöne Nägel, Termin für Termin.</p></div><div class="card reveal"><span class="num">03</span><h3>Nageldesign</h3><p>Dein Wunschdesign: Foto schicken, Probe-Nagel ansehen, freuen.</p></div><div class="card reveal"><span class="num">04</span><h3>Auch für Gäste</h3><p>Ideal für Kurgäste der Federseeklinik, Termine meist innerhalb einer Woche.</p></div></div>
+ <div class="grid n4"><div class="card reveal"><span class="num">01</span><h3>Gelnägel</h3><p>Langlebig, makellos und sauber gearbeitet.</p></div><div class="card reveal"><span class="num">02</span><h3>Modellage &amp; Auffüllen</h3><p>Für dauerhaft schöne Nägel, Termin für Termin.</p></div><div class="card reveal"><span class="num">03</span><h3>Nageldesign</h3><p>Dein Wunschdesign: Foto schicken, Probe-Nagel ansehen, freuen.</p></div><div class="card reveal"><span class="num">04</span><h3>Auch für Gäste</h3><p>Ideal für Kurgäste der Federseeklinik, Termine meist innerhalb einer Woche.</p></div></div>
 </div></section>
 <section><div class="wrap about">
  <div class="reveal"><div class="label">Über uns</div><h2>Erst der Probe-Nagel, dann dein Look.</h2><p>Bei Nicole bekommst du vorab einen Muster-Nagel nach deinem Foto zu sehen, damit das Ergebnis genau so wird, wie du es dir vorstellst. Kein Wunder, dass alle 24 Bewertungen 5 Sterne vergeben.</p>
