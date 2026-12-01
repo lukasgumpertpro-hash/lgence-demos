@@ -1,129 +1,216 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Ahmet&#x27;s Döner – Döner &amp; türkische Spezialitäten in Memmingen-Amendingen</title>
-<meta name="description" content="Ahmet&#x27;s Döner: Döner &amp; türkische Spezialitäten in Memmingen-Amendingen. 4,9 Sterne bei Google.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<title>Ahmet's Döner Memmingen – Döner seit 1995 | Goldhoferstraße 7</title>
+<meta name="description" content="Ahmet's Döner in Memmingen-Amendingen: handgesteckte Spieße seit 1995, Döner, Dürüm und Baklava. Mo–Sa 10–20 Uhr. Telefon 08331 496496.">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=anton:400|barlow:400,500,600,700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Ahmet's Döner","servesCuisine":["Türkisch","Döner"],"telephone":"+498331496496","address":{"@type":"PostalAddress","streetAddress":"Goldhoferstraße 7","postalCode":"87700","addressLocality":"Memmingen","addressCountry":"DE"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:00","closes":"20:00"}]}</script>
 <style>
-:root{--bg:#fff8ee;--ink:#2a130b;--muted:#7a5a48;--card:#ffffff;--accent:#d7261e;--accent2:#f2a516}
-*{box-sizing:border-box;margin:0;padding:0} html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:Anton,Impact,sans-serif;line-height:1.05}
-a{color:inherit} img{display:block;max-width:100%}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-.draft{background:#111;color:#fff;text-align:center;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:9px 16px;position:relative;z-index:20}
-.draft b{color:#ffd36e}
-nav{position:absolute;top:38px;left:0;right:0;z-index:10}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:18px}
-.logo{font-family:Anton,Impact,sans-serif;font-size:26px;color:#fff;text-decoration:none}
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:15px 28px;border-radius:999px;transition:transform .2s,box-shadow .2s;border:0;cursor:pointer}
-.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.25)}
-.btn.ghost{background:transparent;color:#fff;border:2px solid currentColor}
-nav .btn{padding:10px 20px;font-size:14px}
-.hero{position:relative;min-height:92vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:#222 url('https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TEt3d-YSX-HVirRsDfk-y5uByyMFvR9Xufcy5Orb-YBDTjdnOaLFeZ2aXhbk5uAd7EYFllmzXDFyd42EuBlLcdKmMjRrjrcYoUyiyvhlj1vzKTh1GlL3VtRE9xT-TKq9CdkO_cgg=w1800-k-no') center/cover no-repeat}
-.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(42,19,11,.35),rgba(42,19,11,.88))}
-.hero .wrap{position:relative;z-index:2;padding-top:120px;padding-bottom:80px;width:100%}
-.kicker{display:inline-block;text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:600;color:var(--accent2);margin-bottom:18px}
-.hero h1{font-size:clamp(46px,7vw,92px);max-width:820px;margin-bottom:22px;animation:up .9s ease both}
-.hero p{font-size:clamp(17px,2vw,20px);max-width:560px;opacity:.9;margin-bottom:34px;animation:up .9s .15s ease both}
-.cta{display:flex;gap:14px;flex-wrap:wrap;animation:up .9s .3s ease both}
-.rating{display:inline-flex;gap:10px;align-items:center;margin-top:34px;font-size:15px;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);padding:10px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.2)}
-.rating .s{color:#ffc83d;letter-spacing:2px}
-@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
-section{padding:96px 0}
-.label{text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:600;color:var(--accent);margin-bottom:12px}
-h2{font-size:clamp(34px,4.5vw,56px);margin-bottom:44px;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px} .grid.n6{grid-template-columns:repeat(3,1fr)} @media(max-width:1000px){.grid,.grid.n6{grid-template-columns:1fr 1fr}} @media(max-width:560px){.grid,.grid.n6{grid-template-columns:1fr}}
-.card{background:var(--card);border-radius:22px;padding:30px;transition:transform .3s,box-shadow .3s;position:relative}
-.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.12)}
-.card .num{font-family:Anton,Impact,sans-serif;font-size:15px;color:var(--accent);opacity:.8}
-.card h3{font-size:24px;margin:10px 0 8px} .card p{color:var(--muted);font-size:15px}
-.about{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-.about .photo{border-radius:26px;overflow:hidden;aspect-ratio:4/5;background:var(--card)}
-.about .photo img{width:100%;height:100%;object-fit:cover;transition:transform 6s}
-.about .photo:hover img{transform:scale(1.08)}
-.about p{font-size:18px;color:var(--muted)}
-.stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap}
-.stats b{font-family:Anton,Impact,sans-serif;font-size:46px;color:var(--accent);display:block;line-height:1}
-.stats span{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:260px;gap:14px}
-.g{border-radius:18px;overflow:hidden;background:var(--card)} .g:nth-child(1){grid-row:span 2} .g:nth-child(5){grid-column:span 2}
-.g img{width:100%;height:100%;object-fit:cover;transition:transform .6s} .g:hover img{transform:scale(1.06)}
-.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.voice{background:var(--card);border-radius:22px;padding:30px} .voice .stars{color:#f5b301;letter-spacing:3px;margin-bottom:10px}
-.voice h3{font-size:22px;margin-bottom:8px} .voice p{color:var(--muted);font-size:15px}
-.src{margin-top:22px;font-size:13px;color:var(--muted)}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
-.info{background:var(--card);border-radius:26px;padding:38px}
-.info table{width:100%;border-collapse:collapse;margin-top:14px} .info td{padding:9px 0;border-bottom:1px solid rgba(127,127,127,.18)} .info td:last-child{text-align:right;font-weight:600}
-.info .line{display:flex;justify-content:space-between;gap:12px;padding:10px 0;font-size:17px}
-.info a{text-decoration:none;border-bottom:2px solid var(--accent2);font-weight:600}
-.map{border-radius:26px;overflow:hidden;min-height:380px;background:var(--card)} .map iframe{width:100%;height:100%;min-height:380px;border:0;filter:saturate(.85)}
-.final{text-align:center;padding:110px 0;background:var(--accent);color:#fff}
-.final h2{margin:0 auto 26px} .final .btn{background:#fff;color:var(--accent)}
-footer{padding:34px 0;font-size:13px;color:var(--muted)} footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s} .reveal.in{opacity:1;transform:none}
-.fab{position:fixed;right:18px;bottom:18px;z-index:30;display:none;gap:10px;flex-direction:column}
-.fab a{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#fff;text-decoration:none;font-size:24px;box-shadow:0 10px 26px rgba(0,0,0,.3)}
-@media(max-width:860px){.about,.contact{grid-template-columns:1fr} .voices{grid-template-columns:1fr} .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:180px} .g:nth-child(5){grid-column:span 1} nav .btn{display:none} .fab{display:flex} section{padding:70px 0}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-.hero h1{text-transform:uppercase;font-weight:400;font-size:clamp(48px,7.5vw,100px)} h2{text-transform:uppercase;font-weight:400}
-   .badge95{position:absolute;right:6%;top:18%;width:150px;height:150px;border-radius:50%;background:var(--accent2);color:#2a130b;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:Anton;font-size:20px;line-height:1.1;transform:rotate(-12deg);box-shadow:0 10px 30px rgba(0,0,0,.3);animation:spin 18s linear infinite}
-   .badge95 b{font-size:44px;display:block}
-   @keyframes spin{from{transform:rotate(-12deg)}50%{transform:rotate(-4deg) scale(1.04)}to{transform:rotate(-12deg)}}
-   .card{border-top:6px solid var(--accent)} @media(max-width:860px){.badge95{width:100px;height:100px;font-size:14px;top:auto;bottom:24px}.badge95 b{font-size:30px}}
+:root{--red:#c8231c;--red-d:#a11a14;--cream:#fbf4e6;--ink:#231410;--mustard:#f0b429;--iznik:#1d4e89;--line:#e6d7bd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:500 17px/1.6 Barlow,system-ui,sans-serif}
+img{display:block;max-width:100%}a{color:inherit}
+.w{width:min(1180px,100% - 36px);margin:auto}
+.A{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
+:focus-visible{outline:3px solid var(--mustard);outline-offset:2px}
+/* header */
+header{background:var(--red);color:#fff;position:sticky;top:0;z-index:20}
+header .w{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{text-decoration:none;display:flex;align-items:baseline;gap:10px}
+.logo b{font:400 34px Anton,sans-serif;letter-spacing:.01em}
+.logo span{font-weight:700;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mustard)}
+header nav{display:none;gap:26px;font-weight:700;text-transform:uppercase;font-size:14px;letter-spacing:.08em}
+header nav a{text-decoration:none}header nav a:hover{color:var(--mustard)}
+.tel{background:var(--mustard);color:var(--ink);text-decoration:none;font-weight:700;padding:10px 16px;border-radius:4px;white-space:nowrap}
+@media(min-width:880px){header nav{display:flex}}
+/* hero */
+.hero{display:grid;background:var(--ink);color:#fff}
+@media(min-width:900px){.hero{grid-template-columns:1fr 1fr;min-height:620px}}
+.hero .txt{padding:56px 24px 48px;display:flex;flex-direction:column;justify-content:center;position:relative}
+@media(min-width:900px){.hero .txt{padding:64px 56px 64px max(24px,calc((100vw - 1180px)/2))}}
+.since{display:inline-flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:13px;color:var(--mustard)}
+.since:before{content:"";width:34px;height:2px;background:var(--mustard)}
+.hero h1{font-size:clamp(54px,8vw,104px);margin:18px 0 20px}
+.hero h1 em{font-style:normal;color:var(--mustard)}
+.hero p{max-width:470px;color:#e9dcc8;margin:0 0 28px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;font-weight:700;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;padding:15px 24px;border-radius:4px;transition:.15s}
+.btn.r{background:var(--red);color:#fff}.btn.r:hover{background:var(--red-d)}
+.btn.o{border:2px solid #fff;color:#fff}.btn.o:hover{background:#fff;color:var(--ink)}
+.hero .pic{position:relative;min-height:340px}
+.hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stamp{position:absolute;right:22px;bottom:22px;width:128px;height:128px;border-radius:50%;background:var(--mustard);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-10deg);box-shadow:0 10px 24px rgba(0,0,0,.35);text-align:center}
+.stamp small{font-weight:700;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.stamp b{font:400 40px/1 Anton,sans-serif}
+/* info bar */
+.info{background:var(--mustard)}
+.info .w{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;padding:16px 0;font-weight:700}
+@media(min-width:880px){.info .w{grid-template-columns:repeat(4,auto);justify-content:space-between}}
+.info small{display:block;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+.is-open{color:#0f6b2f}.is-closed{color:var(--red-d)}
+/* tile pattern band */
+.tiles{height:26px;background:
+ radial-gradient(circle at 50% 50%,var(--iznik) 0 5px,transparent 6px) 0 0/26px 26px,
+ linear-gradient(45deg,transparent 46%,rgba(29,78,137,.35) 46% 54%,transparent 54%) 0 0/26px 26px,
+ linear-gradient(-45deg,transparent 46%,rgba(29,78,137,.35) 46% 54%,transparent 54%) 0 0/26px 26px,#fff}
+section{padding:88px 0}
+.h2{font-size:clamp(40px,6vw,72px);margin:0 0 10px}
+.lede{max-width:600px;color:#6b4d3f;margin:0 0 40px}
+/* Speisekarte */
+.board{background:#2a1a14;color:#fff;border-radius:10px;padding:34px 26px;display:grid;gap:30px;box-shadow:inset 0 0 0 10px #3a251c,0 18px 40px rgba(35,20,16,.25)}
+@media(min-width:860px){.board{grid-template-columns:1fr 1fr;padding:48px 52px;gap:40px 64px}}
+.board h3{font:400 28px Anton,sans-serif;text-transform:uppercase;color:var(--mustard);margin:0 0 10px;letter-spacing:.02em}
+.board ul{list-style:none;margin:0;padding:0}
+.board li{padding:12px 0;border-bottom:1px dashed rgba(255,255,255,.18)}
+.board li b{font-size:19px;font-weight:700}
+.board li span{display:block;color:#d9c8b3;font-weight:400;font-size:15px}
+.board .fine{grid-column:1/-1;color:#b8a48d;font-size:14px;margin:0}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+@media(min-width:860px){.gal{grid-template-columns:repeat(4,1fr);grid-template-rows:240px 240px}.gal figure:nth-child(1){grid-column:span 2;grid-row:span 2}}
+.gal figure{margin:0;overflow:hidden;border-radius:6px;aspect-ratio:1;background:var(--line)}
+@media(min-width:860px){.gal figure{aspect-ratio:auto}}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal figure:hover img{transform:scale(1.05)}
+/* story */
+.story{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sg{display:grid;gap:36px;align-items:center}
+@media(min-width:880px){.sg{grid-template-columns:1.1fr .9fr;gap:64px}}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.nums div{border:2px solid var(--ink);border-radius:6px;padding:16px}
+.nums b{font:400 44px/1 Anton,sans-serif;color:var(--red);display:block}
+.nums span{font-weight:600;font-size:14px}
+.sg img{border-radius:8px;aspect-ratio:4/5;object-fit:cover;width:100%}
+/* reviews */
+.rv{display:grid;gap:16px}
+@media(min-width:860px){.rv{grid-template-columns:repeat(3,1fr)}}
+.rv div{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px}
+.rv .s{color:var(--mustard);letter-spacing:3px}
+.rv b{display:block;font-size:19px;margin:6px 0}
+.rv p{margin:0;color:#6b4d3f;font-size:16px}
+.g{margin-top:22px;font-weight:600}
+/* visit */
+.visit{background:var(--red);color:#fff}
+.vg{display:grid;gap:30px}
+@media(min-width:880px){.vg{grid-template-columns:1fr 1fr}}
+.visit table{width:100%;border-collapse:collapse}
+.visit td{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.25)}
+.visit td:last-child{text-align:right;font-weight:700}
+.visit tr.today td{color:var(--mustard)}
+.mapbox{background:rgba(0,0,0,.18);border-radius:8px;aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:24px;font-size:15px}
+.mapbox button{margin-top:12px;background:var(--mustard);color:var(--ink);border:0;font:700 15px Barlow,sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:12px 20px;border-radius:4px;cursor:pointer}
+footer{background:var(--ink);color:#bfae98;font-size:14px;padding:28px 0 88px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(min-width:880px){footer{padding-bottom:28px}}
+.mob{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr}
+.mob a{text-align:center;padding:16px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;text-decoration:none}
+.mob a:first-child{background:var(--red);color:#fff}.mob a:last-child{background:var(--mustard)}
+@media(min-width:880px){.mob{display:none}}
+.draft{position:fixed;left:12px;bottom:68px;z-index:40;background:#fff;color:#111;font:600 12px system-ui,sans-serif;padding:7px 12px;border-radius:999px;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+@media(min-width:880px){.draft{bottom:14px}}
+.js [data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.js [data-reveal].in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js [data-reveal]{opacity:1;transform:none;transition:none}}
 </style>
 </head>
-<body>
-<div class="draft">✨ <b>Unverbindlicher Entwurf</b>, erstellt von LGence für Ahmet&#x27;s Döner</div>
-<nav><div class="wrap"><a class="logo" href="#">Ahmet&#x27;s</a><a class="btn" href="tel:+498331496496">📞 08331 496496</a></div></nav>
-<header class="hero"><div class="badge95">Seit<b>1995</b></div>
- <div class="wrap">
-  <div class="kicker">Seit 1995 in Memmingen</div>
-  <h1>Der Döner,<br>von dem Memmingen spricht.</h1>
-  <p>Traditioneller Döner und türkische Spezialitäten im Gewerbegebiet Nord. Die Spieße werden bei uns noch von Hand gesteckt. Frisch, schnell und fair im Preis.</p>
-  <div class="cta"><a class="btn" href="tel:+498331496496">Jetzt bestellen</a></div>
-  <div class="rating"><span class="s">★★★★★</span><b>4,9</b> bei Google · 769 Bewertungen</div>
-  
- </div>
-</header>
+<body data-hours='{"1":[["10:00","20:00"]],"2":[["10:00","20:00"]],"3":[["10:00","20:00"]],"4":[["10:00","20:00"]],"5":[["10:00","20:00"]],"6":[["10:00","20:00"]]}'>
+<header><div class="w">
+ <a class="logo" href="#"><b>AHMET'S</b><span>Döner · Memmingen</span></a>
+ <nav aria-label="Navigation"><a href="#karte">Speisekarte</a><a href="#geschichte">Seit 1995</a><a href="#bewertungen">Bewertungen</a><a href="#anfahrt">Anfahrt</a></nav>
+ <a class="tel" href="tel:+498331496496">08331 496496</a>
+</div></header>
 
-<section id="leistungen" class=""><div class="wrap">
- <div class="label reveal">Unser Angebot</div>
- <h2 class="reveal">Das machen wir. Und zwar richtig.</h2>
- <div class="grid n4"><div class="card reveal"><span class="num">01</span><h3>Döner im Brot</h3><p>Der Klassiker: frisches Fladenbrot, Fleisch vom handgesteckten Spieß, knackiger Salat.</p></div><div class="card reveal"><span class="num">02</span><h3>Rollkebab</h3><p>Im Wrap gerollt mit Fleisch, Salat, Tomate und hausgemachter Joghurtsauce.</p></div><div class="card reveal"><span class="num">03</span><h3>Teller &amp; Box</h3><p>Für den großen Hunger: Fleisch, Beilage, Salat und Sauce.</p></div><div class="card reveal"><span class="num">04</span><h3>Baklava</h3><p>Süßer Abschluss, frisch und hausgemacht empfohlen.</p></div></div>
-</div></section>
-<section><div class="wrap about">
- <div class="reveal"><div class="label">Über uns</div><h2>Handgesteckt. Seit 1995.</h2><p>Seit fast drei Jahrzehnten steht Ahmet&#x27;s für ehrlichen Döner im Memminger Norden. Über 760 Google-Bewertungen mit 4,9 Sternen sprechen für sich: Wer einmal da war, kommt wieder.</p>
-  <div class="stats"><div><b>4,9</b><span>Sterne</span></div><div><b>769</b><span>Bewertungen</span></div></div></div>
- <div class="photo reveal"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QnWlvXSZqbtLsYIATk8FIxVroFtBZ1tnAj1wbs9DJq06j9ibaQKNtS5rJV0gBxO-1zlEtHt1nIqCuP8eJnd03loKPLwtK6DOKkY0spb1rN0lxcDkhAQlQt4WEZaw-OA06ZlFO7i84FPHY=w1000-k-no" alt="Ahmet&#x27;s Döner" loading="lazy"></div>
-</div></section>
-<section style="padding-top:0"><div class="wrap"><div class="label reveal">Einblicke</div><h2 class="reveal">Ein paar Eindrücke.</h2><div class="gallery"><figure class="g reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QnWlvXSZqbtLsYIATk8FIxVroFtBZ1tnAj1wbs9DJq06j9ibaQKNtS5rJV0gBxO-1zlEtHt1nIqCuP8eJnd03loKPLwtK6DOKkY0spb1rN0lxcDkhAQlQt4WEZaw-OA06ZlFO7i84FPHY=w900-k-no" alt="Ahmet&#x27;s Döner Foto 1" onerror="this.parentNode.remove()"></figure><figure class="g reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SK0XnUqSA-QX50hQTh5ZiFezdVse-ksRcnhf11SoNGV2I7azjgugjYWYGH3wwhHmQkd_5RZmBnpg52GR4P113tiJ6H6FB0udnzxvGOGvt3Tdi_Kpw8-XhrgBSP0QgPTLQcWdJdg-bhVck=w900-k-no" alt="Ahmet&#x27;s Döner Foto 2" onerror="this.parentNode.remove()"></figure><figure class="g reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tdm-0WAbDv8rionzDx5mQAuQTS48oUPgavjgTktE4Ll-jTSMCOdWpRz6v07DPXeQ1c55MQPS-R0CIM9RWahYbmYMAxCNi7bE2TO0I3ObotvMSW54FzziQG8t_02mmQrSvRINK8=w900-k-no" alt="Ahmet&#x27;s Döner Foto 3" onerror="this.parentNode.remove()"></figure><figure class="g reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RcZef35jYd5SzLUSVr7UjHvn2u3Y4vrtoiHm3z1zYiqBAmmvwuPERdKCfKV19q20JNA7OMYnBEl9nOzwNwuEl6WSSkz7jgZTktq8bJAMPDLzGbQBSgrXZL_ok2nc-p5_OSHHmH=w900-k-no" alt="Ahmet&#x27;s Döner Foto 4" onerror="this.parentNode.remove()"></figure><figure class="g reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RKD-86Ve9zpvmu9BAo62rrIYwiVP_eUbOGJA3oHiCDjIxhcGbTPUQz7sra2VsaXpAGTW_zSEi7GDXwsX9Edl0o4r7-tsbDt_52w_Z8GJb5HJy3Hl3bpuurb5h_V_YFu6PVW3ax=w900-k-no" alt="Ahmet&#x27;s Döner Foto 5" onerror="this.parentNode.remove()"></figure></div></div></section>
-<section class=""><div class="wrap">
- <div class="label reveal">Kundenstimmen</div>
- <h2 class="reveal">Was unsere Kunden sagen.</h2>
- <div class="voices"><div class="voice reveal"><div class="stars">★★★★★</div><h3>Hält, was er verspricht</h3><p>Gäste schreiben, dass der Hype hier wirklich berechtigt ist.</p></div><div class="voice reveal"><div class="stars">★★★★★</div><h3>Schnell &amp; freundlich</h3><p>Immer wieder gelobt: das freundliche Team und der schnelle Service.</p></div><div class="voice reveal"><div class="stars">★★★★★</div><h3>Sauber &amp; lecker</h3><p>Frische Zutaten, sauberer Laden und ein gutes Baklava zum Abschluss.</p></div></div>
- <p class="src reveal">Sinngemäße Zusammenfassung der Google-Bewertungen, Stand Dezember 2026.</p>
-</div></section>
-<section id="kontakt"><div class="wrap">
- <div class="label reveal">Kontakt & Anfahrt</div><h2 class="reveal">So finden Sie uns.</h2>
- <div class="contact">
-  <div class="info reveal">
-   <div class="line"><span>Telefon</span><a href="tel:+498331496496">08331 496496</a></div>
-   <div class="line"><span>Adresse</span><span style="text-align:right">Goldhoferstraße 7<br>87700 Memmingen-Amendingen</span></div>
-   <table><tr><td>Mo – Sa</td><td>10:00 – 20:00</td></tr><tr><td>So</td><td>Ruhetag</td></tr></table>
-  </div>
-  <div class="map reveal"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Ahmet%27s%20D%C3%B6ner%2C%20Goldhoferstra%C3%9Fe%207%2C%2087700%20Memmingen-Amendingen&z=15&output=embed" title="Karte"></iframe></div>
+<main>
+<section class="hero" style="padding:0">
+ <div class="txt">
+  <span class="since">Seit 1995 in Memmingen</span>
+  <h1 class="A">Döner, wie er <em>sein muss.</em></h1>
+  <p>Jeder Spieß wird bei uns von Hand gesteckt. Seit über 30 Jahren im Gewerbegebiet Nord in Amendingen. Frisch, schnell und zu fairen Preisen.</p>
+  <div class="row"><a class="btn r" href="tel:+498331496496">Jetzt bestellen</a><a class="btn o" href="#karte">Speisekarte</a></div>
+ </div>
+ <div class="pic">
+  <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QnWlvXSZqbtLsYIATk8FIxVroFtBZ1tnAj1wbs9DJq06j9ibaQKNtS5rJV0gBxO-1zlEtHt1nIqCuP8eJnd03loKPLwtK6DOKkY0spb1rN0lxcDkhAQlQt4WEZaw-OA06ZlFO7i84FPHY=w1400-k-no-rw" alt="Döner von Ahmet's in Memmingen" fetchpriority="high">
+  <div class="stamp"><small>Seit</small><b>1995</b></div>
+ </div>
+</section>
+<div class="info"><div class="w">
+ <div><small>Heute</small><span data-open-status>Mo–Sa 10–20 Uhr</span></div>
+ <div><small>Bewertung</small>4,9 ★ · 769 Google-Bewertungen</div>
+ <div><small>Adresse</small>Goldhoferstraße 7, Amendingen</div>
+ <div><small>Vorbestellen</small><a href="tel:+498331496496">08331 496496</a></div>
+</div></div>
+
+<section id="karte"><div class="w">
+ <h2 class="A h2" data-reveal>Speisekarte</h2>
+ <p class="lede" data-reveal>Alles frisch, alles vom handgesteckten Spieß. Ruf an und hol dein Essen ohne Wartezeit ab.</p>
+ <div class="board" data-reveal>
+  <div><h3>Vom Spieß</h3><ul>
+   <li><b>Döner im Brot</b><span>Fladenbrot, Fleisch, Salat und Soße</span></li>
+   <li><b>Rollkebab / Dürüm</b><span>im Wrap mit Fleisch, Salat, Tomate und Joghurtsoße</span></li>
+   <li><b>Dönerteller</b><span>Fleisch mit Beilage und Salat</span></li>
+  </ul></div>
+  <div><h3>Dazu &amp; danach</h3><ul>
+   <li><b>Baklava</b><span>süß und frisch, unsere Gäste empfehlen es</span></li>
+   <li><b>Getränke</b><span>kalt aus dem Kühlschrank</span></li>
+   <li><b>Türkische Spezialitäten</b><span>fragt nach, was es heute gibt</span></li>
+  </ul></div>
+  <p class="fine">Aktuelle Preise und die komplette Karte findest du bei uns im Laden. <!-- Kunde: Speisekarte mit Preisen liefern --></p>
  </div>
 </div></section>
-<section class="final"><div class="wrap"><h2>Wir freuen uns auf Sie.</h2><a class="btn" href="tel:+498331496496">📞 08331 496496</a></div></section>
-<footer><div class="wrap"><span>© 2026 Ahmet&#x27;s Döner · Memmingen-Amendingen</span><span>Impressum · Datenschutz</span></div></footer>
-<div class="fab"><a href="tel:+498331496496" style="background:var(--accent)" aria-label="Anrufen">📞</a></div>
-<script>
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-</script>
-</body></html>
+<div class="tiles" aria-hidden="true"></div>
+
+<section style="padding-bottom:0" aria-label="Fotos"><div class="w gal">
+ <figure data-reveal><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SK0XnUqSA-QX50hQTh5ZiFezdVse-ksRcnhf11SoNGV2I7azjgugjYWYGH3wwhHmQkd_5RZmBnpg52GR4P113tiJ6H6FB0udnzxvGOGvt3Tdi_Kpw8-XhrgBSP0QgPTLQcWdJdg-bhVck=w1000-k-no-rw" alt="Essen bei Ahmet's Döner"></figure>
+ <figure data-reveal><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tdm-0WAbDv8rionzDx5mQAuQTS48oUPgavjgTktE4Ll-jTSMCOdWpRz6v07DPXeQ1c55MQPS-R0CIM9RWahYbmYMAxCNi7bE2TO0I3ObotvMSW54FzziQG8t_02mmQrSvRINK8=w600-k-no-rw" alt="Ahmet's Döner Foto"></figure>
+ <figure data-reveal><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RcZef35jYd5SzLUSVr7UjHvn2u3Y4vrtoiHm3z1zYiqBAmmvwuPERdKCfKV19q20JNA7OMYnBEl9nOzwNwuEl6WSSkz7jgZTktq8bJAMPDLzGbQBSgrXZL_ok2nc-p5_OSHHmH=w600-k-no-rw" alt="Ahmet's Döner Foto"></figure>
+ <figure data-reveal><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RKD-86Ve9zpvmu9BAo62rrIYwiVP_eUbOGJA3oHiCDjIxhcGbTPUQz7sra2VsaXpAGTW_zSEi7GDXwsX9Edl0o4r7-tsbDt_52w_Z8GJb5HJy3Hl3bpuurb5h_V_YFu6PVW3ax=w600-k-no-rw" alt="Ahmet's Döner Foto"></figure>
+ <figure data-reveal><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TEt3d-YSX-HVirRsDfk-y5uByyMFvR9Xufcy5Orb-YBDTjdnOaLFeZ2aXhbk5uAd7EYFllmzXDFyd42EuBlLcdKmMjRrjrcYoUyiyvhlj1vzKTh1GlL3VtRE9xT-TKq9CdkO_cgg=w600-k-no-rw" alt="Ahmet's Döner von außen"></figure>
+</div></section>
+
+<section class="story" id="geschichte" style="margin-top:88px"><div class="w sg">
+ <div data-reveal>
+  <span class="since" style="color:var(--red)">Unsere Geschichte</span>
+  <h2 class="A h2" style="margin-top:14px">Handgesteckt. Seit 1995.</h2>
+  <p>Seit 1995 gibt es Ahmet's im Memminger Norden. Und seit 1995 gilt bei uns: Das Fleisch wird von Hand auf den Spieß gesteckt.</p>
+  <p>Dazu gibt es türkische Spezialitäten und süßes Baklava. Unsere Gäste kommen aus der Nachbarschaft, aus dem Gewerbegebiet und von weiter her, wie die Bewertungen zeigen.</p>
+  <div class="nums"><div><b>1995</b><span>gegründet in Memmingen</span></div><div><b>4,9 ★</b><span>bei 769 Bewertungen</span></div></div>
+ </div>
+ <img data-reveal loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TEt3d-YSX-HVirRsDfk-y5uByyMFvR9Xufcy5Orb-YBDTjdnOaLFeZ2aXhbk5uAd7EYFllmzXDFyd42EuBlLcdKmMjRrjrcYoUyiyvhlj1vzKTh1GlL3VtRE9xT-TKq9CdkO_cgg=w800-h1000-k-no-rw" alt="Eingang von Ahmet's Döner in der Goldhoferstraße">
+</div></section>
+
+<section id="bewertungen"><div class="w">
+ <h2 class="A h2" data-reveal>Was Gäste sagen</h2>
+ <p class="lede" data-reveal>4,9 von 5 Sternen aus 769 Google-Bewertungen. Das liest man dort immer wieder:</p>
+ <div class="rv">
+  <div data-reveal><span class="s">★★★★★</span><b>Hält, was er verspricht</b><p>Gäste schreiben, dass der gute Ruf hier wirklich berechtigt ist.</p></div>
+  <div data-reveal><span class="s">★★★★★</span><b>Schnell &amp; freundlich</b><p>Immer wieder gelobt: das freundliche Team und der schnelle Service.</p></div>
+  <div data-reveal><span class="s">★★★★★</span><b>Sauber &amp; lecker</b><p>Frische Zutaten, sauberer Laden und ein gutes Baklava zum Schluss.</p></div>
+ </div>
+ <p class="g"><a href="https://www.google.com/maps/place/?q=place_id:ChIJp_KeT2jym0cRbleKTo8nZR8" target="_blank" rel="noopener">Alle Bewertungen auf Google →</a></p>
+</div></section>
+
+<section class="visit" id="anfahrt"><div class="w vg">
+ <div data-reveal>
+  <h2 class="A h2">So findest du uns</h2>
+  <p style="font-size:20px;font-weight:700;margin:0 0 4px">Goldhoferstraße 7</p>
+  <p style="margin:0 0 22px">87700 Memmingen-Amendingen · <a href="tel:+498331496496">08331 496496</a></p>
+  <table>
+   <tr data-day="1"><td>Montag</td><td>10:00 – 20:00</td></tr><tr data-day="2"><td>Dienstag</td><td>10:00 – 20:00</td></tr>
+   <tr data-day="3"><td>Mittwoch</td><td>10:00 – 20:00</td></tr><tr data-day="4"><td>Donnerstag</td><td>10:00 – 20:00</td></tr>
+   <tr data-day="5"><td>Freitag</td><td>10:00 – 20:00</td></tr><tr data-day="6"><td>Samstag</td><td>10:00 – 20:00</td></tr>
+   <tr data-day="0"><td>Sonntag</td><td>Ruhetag</td></tr>
+  </table>
+ </div>
+ <div class="mapbox" data-map="Ahmet Döner, Goldhoferstraße 7, 87700 Memmingen" data-reveal><div>Die Karte wird von Google Maps geladen.<br><button type="button">Karte anzeigen</button></div></div>
+</div></section>
+</main>
+<footer><div class="w"><span>© 2026 Ahmet's Döner · Goldhoferstraße 7 · 87700 Memmingen</span><span><a href="#">Impressum</a> · <a href="#">Datenschutz</a></span></div></footer>
+<nav class="mob" aria-label="Schnellkontakt"><a href="tel:+498331496496">Anrufen</a><a href="#karte">Speisekarte</a></nav>
+<div class="draft">Entwurf von LGence</div>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

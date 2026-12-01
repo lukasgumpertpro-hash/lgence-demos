@@ -1,127 +1,200 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Barber Shop BC – Barbershop in Biberach an der Riß</title>
-<meta name="description" content="Barber Shop BC: Barbershop in Biberach an der Riß. 4,9 Sterne bei Google.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<title>Barber Shop BC – Barbier in der Biberacher Altstadt | Karpfengasse 6</title>
+<meta name="description" content="Barber Shop BC in Biberach an der Riß: Haarschnitt, Fade, Bart und Rasur in der Karpfengasse 6. Mo–Sa 9–19 Uhr. 4,9 Sterne bei Google.">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=oswald:500,600|libre-baskerville:400,400i,700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BarberShop","name":"Barber Shop BC","telephone":"+4973515770845","address":{"@type":"PostalAddress","streetAddress":"Karpfengasse 6","postalCode":"88400","addressLocality":"Biberach an der Riß","addressCountry":"DE"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"19:00"}]}</script>
 <style>
-:root{--bg:#111111;--ink:#f3efe7;--muted:#a39d92;--card:#1b1b1b;--accent:#c9a35c;--accent2:#b23a2b}
-*{box-sizing:border-box;margin:0;padding:0} html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;line-height:1.05}
-a{color:inherit} img{display:block;max-width:100%}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-.draft{background:#111;color:#fff;text-align:center;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:9px 16px;position:relative;z-index:20}
-.draft b{color:#ffd36e}
-nav{position:absolute;top:38px;left:0;right:0;z-index:10}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:18px}
-.logo{font-family:'Bebas Neue',Impact,sans-serif;font-size:26px;color:#fff;text-decoration:none}
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:15px 28px;border-radius:999px;transition:transform .2s,box-shadow .2s;border:0;cursor:pointer}
-.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.25)}
-.btn.ghost{background:transparent;color:#fff;border:2px solid currentColor}
-nav .btn{padding:10px 20px;font-size:14px}
-.hero{position:relative;min-height:92vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:#222 url('https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QESglqZz6FHdHYloT7dcvqZ9iGS0aR8QGFM1hm9gmFA5FxRluww4_cmnYo2-5rpK3ookaLg3WSgVuRORhUjmNOoI8JmpKEGTnbkn5g1IPV7C9uPNzaG2e2FXY-XQBKOa5OvV8=w1800-k-no') center/cover no-repeat}
-.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.92) 0%,rgba(10,10,10,.65) 55%,rgba(10,10,10,.2) 100%)}
-.hero .wrap{position:relative;z-index:2;padding-top:120px;padding-bottom:80px;width:100%}
-.kicker{display:inline-block;text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:600;color:var(--accent2);margin-bottom:18px}
-.hero h1{font-size:clamp(46px,7vw,92px);max-width:820px;margin-bottom:22px;animation:up .9s ease both}
-.hero p{font-size:clamp(17px,2vw,20px);max-width:560px;opacity:.9;margin-bottom:34px;animation:up .9s .15s ease both}
-.cta{display:flex;gap:14px;flex-wrap:wrap;animation:up .9s .3s ease both}
-.rating{display:inline-flex;gap:10px;align-items:center;margin-top:34px;font-size:15px;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);padding:10px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.2)}
-.rating .s{color:#ffc83d;letter-spacing:2px}
-@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+:root{--black:#121110;--coal:#1c1a18;--bone:#efe8dc;--bone2:#d9d0c1;--oxblood:#7d1f1a;--brass:#b8925a;--grey:#8f877c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--black);color:var(--bone);font:17px/1.65 'Libre Baskerville',Georgia,serif}
+img{display:block;max-width:100%}
+a{color:inherit}
+.o{font-family:Oswald,'Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.w{width:min(1180px,100% - 40px);margin:auto}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+/* top */
+.strip{border-bottom:1px solid #2b2824;font-size:13px;color:var(--grey)}
+.strip .w{display:flex;justify-content:space-between;gap:12px;padding:9px 0}
+.strip .st.is-open{color:#9fbf8a}.strip .st.is-closed{color:#d18a7a}
+header{position:sticky;top:0;z-index:20;background:rgba(18,17,16,.94);backdrop-filter:blur(6px);border-bottom:1px solid #2b2824}
+header .w{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{text-decoration:none;display:flex;align-items:center;gap:14px}
+.logo .mk{width:46px;height:46px;border:2px solid var(--brass);border-radius:50%;display:grid;place-items:center;font:600 17px Oswald,sans-serif;color:var(--brass);letter-spacing:.04em}
+.logo b{font:600 21px Oswald,sans-serif;letter-spacing:.14em;display:block;line-height:1}
+.logo small{font-size:11px;color:var(--grey);letter-spacing:.2em;font-family:Oswald,sans-serif;text-transform:uppercase}
+nav.m{display:none;gap:30px;font:500 14px Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+nav.m a{text-decoration:none;color:var(--bone2)}nav.m a:hover{color:var(--brass)}
+.call{font:600 14px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:1px solid var(--brass);color:var(--brass);padding:11px 16px;transition:.2s}
+.call:hover{background:var(--brass);color:var(--black)}
+@media(min-width:900px){nav.m{display:flex}}
+/* hero */
+.hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,17,16,.2) 30%,rgba(18,17,16,.95))}
+.hero .w{position:relative;z-index:2;padding:0 0 64px}
+.hero .k{color:var(--brass);font-size:13px}
+.hero h1{font:600 clamp(44px,8.5vw,110px)/.95 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.01em;margin:14px 0 18px;max-width:900px}
+.hero h1 i{font:italic 400 .48em 'Libre Baskerville',serif;text-transform:none;letter-spacing:0;color:var(--bone2);display:block;margin-top:8px}
+.hero p{max-width:520px;color:var(--bone2);margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.b1,.b2{font:600 15px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;padding:16px 26px;display:inline-block;transition:.2s}
+.b1{background:var(--oxblood);color:#fff}.b1:hover{background:#962822}
+.b2{border:1px solid var(--bone2)}.b2:hover{background:var(--bone);color:var(--black)}
+/* pole divider */
+.pole{height:10px;background:repeating-linear-gradient(-45deg,var(--oxblood) 0 12px,var(--bone) 12px 24px,#1f3a6b 24px 36px,var(--bone) 36px 48px)}
+/* services */
 section{padding:96px 0}
-.label{text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:600;color:var(--accent);margin-bottom:12px}
-h2{font-size:clamp(34px,4.5vw,56px);margin-bottom:44px;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px} .grid.n6{grid-template-columns:repeat(3,1fr)} @media(max-width:1000px){.grid,.grid.n6{grid-template-columns:1fr 1fr}} @media(max-width:560px){.grid,.grid.n6{grid-template-columns:1fr}}
-.card{background:var(--card);border-radius:22px;padding:30px;transition:transform .3s,box-shadow .3s;position:relative}
-.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.12)}
-.card .num{font-family:'Bebas Neue',Impact,sans-serif;font-size:15px;color:var(--accent);opacity:.8}
-.card h3{font-size:24px;margin:10px 0 8px} .card p{color:var(--muted);font-size:15px}
-.about{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-.about .photo{border-radius:26px;overflow:hidden;aspect-ratio:4/5;background:var(--card)}
-.about .photo img{width:100%;height:100%;object-fit:cover;transition:transform 6s}
-.about .photo:hover img{transform:scale(1.08)}
-.about p{font-size:18px;color:var(--muted)}
-.stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap}
-.stats b{font-family:'Bebas Neue',Impact,sans-serif;font-size:46px;color:var(--accent);display:block;line-height:1}
-.stats span{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:260px;gap:14px}
-.g{border-radius:18px;overflow:hidden;background:var(--card)} .g:nth-child(1){grid-row:span 2} .g:nth-child(5){grid-column:span 2}
-.g img{width:100%;height:100%;object-fit:cover;transition:transform .6s} .g:hover img{transform:scale(1.06)}
-.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.voice{background:var(--card);border-radius:22px;padding:30px} .voice .stars{color:#f5b301;letter-spacing:3px;margin-bottom:10px}
-.voice h3{font-size:22px;margin-bottom:8px} .voice p{color:var(--muted);font-size:15px}
-.src{margin-top:22px;font-size:13px;color:var(--muted)}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
-.info{background:var(--card);border-radius:26px;padding:38px}
-.info table{width:100%;border-collapse:collapse;margin-top:14px} .info td{padding:9px 0;border-bottom:1px solid rgba(127,127,127,.18)} .info td:last-child{text-align:right;font-weight:600}
-.info .line{display:flex;justify-content:space-between;gap:12px;padding:10px 0;font-size:17px}
-.info a{text-decoration:none;border-bottom:2px solid var(--accent2);font-weight:600}
-.map{border-radius:26px;overflow:hidden;min-height:380px;background:var(--card)} .map iframe{width:100%;height:100%;min-height:380px;border:0;filter:saturate(.85)}
-.final{text-align:center;padding:110px 0;background:var(--accent);color:#fff}
-.final h2{margin:0 auto 26px} .final .btn{background:#fff;color:var(--accent)}
-footer{padding:34px 0;font-size:13px;color:var(--muted)} footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s} .reveal.in{opacity:1;transform:none}
-.fab{position:fixed;right:18px;bottom:18px;z-index:30;display:none;gap:10px;flex-direction:column}
-.fab a{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#fff;text-decoration:none;font-size:24px;box-shadow:0 10px 26px rgba(0,0,0,.3)}
-@media(max-width:860px){.about,.contact{grid-template-columns:1fr} .voices{grid-template-columns:1fr} .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:180px} .g:nth-child(5){grid-column:span 1} nav .btn{display:none} .fab{display:flex} section{padding:70px 0}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-.hero h1{letter-spacing:.02em;text-transform:uppercase;font-weight:400;font-size:clamp(56px,9vw,120px)} h2{text-transform:uppercase;letter-spacing:.02em;font-weight:400}
-   .pole{position:absolute;right:0;top:0;bottom:0;width:14px;background:repeating-linear-gradient(-45deg,#b23a2b 0 14px,#f3efe7 14px 28px,#24458f 28px 42px,#f3efe7 42px 56px);opacity:.9}
-   .card{border:1px solid #2a2a2a}
+.h2{font:600 clamp(32px,5vw,58px)/1 Oswald,sans-serif;text-transform:uppercase;margin:0 0 12px}
+.sub{color:var(--grey);font-style:italic;margin:0 0 44px}
+.menu{display:grid;gap:0 64px}
+@media(min-width:860px){.menu{grid-template-columns:1fr 1fr}}
+.menu div{padding:22px 0;border-bottom:1px dashed #3a3631}
+.menu h3{margin:0;display:flex;align-items:baseline;gap:12px;font:500 20px Oswald,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.menu h3:after{content:"";flex:1;border-bottom:1px dotted #5a544c;transform:translateY(-5px)}
+.menu h3 span{order:3;font:400 14px 'Libre Baskerville',serif;text-transform:none;letter-spacing:0;color:var(--brass)}
+.menu p{margin:6px 0 0;color:var(--bone2);font-size:15px}
+.note{margin-top:26px;font-size:14px;color:var(--grey)}
+/* photo strip */
+.photos{padding:0}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(78vw,380px);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 8px;scrollbar-width:thin}
+.rail figure{margin:0;scroll-snap-align:start;aspect-ratio:3/4;overflow:hidden;background:var(--coal)}
+.rail img{width:100%;height:100%;object-fit:cover;filter:grayscale(.25);transition:.5s}
+.rail figure:hover img{filter:none;transform:scale(1.03)}
+/* about */
+.about{background:var(--bone);color:var(--black)}
+.ab{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.ab{grid-template-columns:1fr 1fr;gap:72px}}
+.ab img{aspect-ratio:1;object-fit:cover;width:100%}
+.ab .h2{color:var(--black)}
+.ab p{color:#3d3832}
+.quote{border-left:3px solid var(--oxblood);padding:6px 0 6px 20px;font-style:italic;margin:26px 0}
+/* reviews */
+.rv{display:grid;gap:28px;align-items:center}
+@media(min-width:860px){.rv{grid-template-columns:.8fr 1.2fr}}
+.score{border:1px solid #3a3631;padding:34px;text-align:center}
+.score b{font:600 92px/1 Oswald,sans-serif;color:var(--brass);display:block}
+.score .s{color:var(--brass);letter-spacing:6px;font-size:22px}
+.score small{display:block;color:var(--grey);margin-top:8px}
+.rvl{display:grid;gap:14px}
+.rvl div{background:var(--coal);padding:22px 24px}
+.rvl b{font:500 16px Oswald,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--bone)}
+.rvl p{margin:6px 0 0;color:var(--bone2);font-size:15px}
+/* visit */
+.visit{background:var(--coal)}
+.vg{display:grid;gap:30px}
+@media(min-width:900px){.vg{grid-template-columns:1fr 1fr}}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td{padding:12px 0;border-bottom:1px solid #34302b}
+td:last-child{text-align:right;font-family:Oswald,sans-serif;letter-spacing:.06em}
+tr.today td{color:var(--brass)}
+.addr{font-size:19px;margin:0 0 6px}
+.mapbox{background:#26231f;aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:24px;color:var(--grey);font-size:14px}
+.mapbox button{margin-top:14px;font:600 14px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;background:none;border:1px solid var(--brass);color:var(--brass);padding:12px 20px;cursor:pointer}
+footer{padding:34px 0 90px;font-size:13px;color:var(--grey);border-top:1px solid #2b2824}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(min-width:900px){footer{padding-bottom:34px}}
+.mob{position:fixed;bottom:0;left:0;right:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;background:var(--black);border-top:1px solid #2b2824}
+.mob a{text-align:center;padding:16px;font:600 14px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.mob a:first-child{background:var(--oxblood)}
+@media(min-width:900px){.mob{display:none}}
+.draft{position:fixed;left:12px;bottom:70px;z-index:40;background:#fff;color:#111;font:600 12px system-ui,sans-serif;padding:7px 12px;border-radius:999px;box-shadow:0 4px 16px rgba(0,0,0,.35)}
+@media(min-width:900px){.draft{bottom:14px}}
+.js [data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}
+.js [data-reveal].in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js [data-reveal]{opacity:1;transform:none;transition:none}}
 </style>
 </head>
-<body>
-<div class="draft">✨ <b>Unverbindlicher Entwurf</b>, erstellt von LGence für Barber Shop BC</div>
-<nav><div class="wrap"><a class="logo" href="#">BC</a><a class="btn" href="tel:+4973515770845">📞 07351 5770845</a></div></nav>
-<header class="hero"><div class="pole"></div>
- <div class="wrap">
-  <div class="kicker">Barbershop · Biberacher Altstadt</div>
-  <h1>Frischer Schnitt.<br>Sauberer Bart.</h1>
-  <p>Klassische Herrenschnitte, Fades und Bartpflege mitten in der Biberacher Altstadt. Platz nehmen, zurücklehnen, gut aussehen.</p>
-  <div class="cta"><a class="btn" href="tel:+4973515770845">Jetzt anrufen</a></div>
-  <div class="rating"><span class="s">★★★★★</span><b>4,9</b> bei Google · 276 Bewertungen</div>
-  
- </div>
-</header>
+<body data-hours='{"1":[["09:00","19:00"]],"2":[["09:00","19:00"]],"3":[["09:00","19:00"]],"4":[["09:00","19:00"]],"5":[["09:00","19:00"]],"6":[["09:00","19:00"]]}'>
+<div class="strip"><div class="w"><span>Karpfengasse 6 · Biberach an der Riß</span><span class="st" data-open-status>Mo–Sa 9–19 Uhr</span></div></div>
+<header><div class="w">
+ <a class="logo" href="#"><span class="mk">BC</span><span><b>Barber Shop BC</b><small>Biberach an der Riß</small></span></a>
+ <nav class="m" aria-label="Navigation"><a href="#service">Service</a><a href="#salon">Salon</a><a href="#stimmen">Bewertungen</a><a href="#besuch">Anfahrt</a></nav>
+ <a class="call" href="tel:+4973515770845">07351 5770845</a>
+</div></header>
 
-<section id="leistungen" class=""><div class="wrap">
- <div class="label reveal">Unser Angebot</div>
- <h2 class="reveal">Das machen wir. Und zwar richtig.</h2>
- <div class="grid n4"><div class="card reveal"><span class="num">01</span><h3>Haarschnitt</h3><p>Klassisch oder modern, Fade, Undercut oder Kurzhaar, so wie du ihn willst.</p></div><div class="card reveal"><span class="num">02</span><h3>Bart &amp; Konturen</h3><p>Bart trimmen, Konturen ziehen und in Form bringen.</p></div><div class="card reveal"><span class="num">03</span><h3>Nassrasur</h3><p>Traditionelle Rasur mit dem Messer für ein glattes Finish.</p></div><div class="card reveal"><span class="num">04</span><h3>Waschen &amp; Styling</h3><p>Der letzte Schliff, damit alles sitzt.</p></div></div>
+<main>
+<section class="hero" style="padding:0">
+ <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QESglqZz6FHdHYloT7dcvqZ9iGS0aR8QGFM1hm9gmFA5FxRluww4_cmnYo2-5rpK3ookaLg3WSgVuRORhUjmNOoI8JmpKEGTnbkn5g1IPV7C9uPNzaG2e2FXY-XQBKOa5OvV8=w1800-k-no-rw" alt="Barberstühle im Barber Shop BC in Biberach" fetchpriority="high">
+ <div class="w">
+  <div class="k o">Herrenfriseur · Altstadt Biberach</div>
+  <h1>Schnitt. Bart. Rasur.<i>mitten in der Karpfengasse</i></h1>
+  <p>Klassische Herrenschnitte, saubere Fades und Bartpflege mit dem Messer. Sechs Tage die Woche, wenige Schritte vom Marktplatz.</p>
+  <div class="btns"><a class="b1" href="tel:+4973515770845">Anrufen</a><a class="b2" href="#besuch">Öffnungszeiten</a></div>
+ </div>
+</section>
+<div class="pole" aria-hidden="true"></div>
+
+<section id="service"><div class="w">
+ <h2 class="h2" data-reveal>Service</h2>
+ <p class="sub" data-reveal>Was du bei uns bekommst.</p>
+ <div class="menu">
+  <div data-reveal><h3>Herrenhaarschnitt<span>klassisch &amp; modern</span></h3><p>Mit Schere und Maschine, kurz oder länger, so wie du ihn trägst.</p></div>
+  <div data-reveal><h3>Fade &amp; Skin Fade<span>sauber verblendet</span></h3><p>Weiche Übergänge, scharfe Konturen, Nacken und Seiten exakt.</p></div>
+  <div data-reveal><h3>Bart trimmen<span>in Form gebracht</span></h3><p>Länge kürzen, Konturen ziehen, Wangen- und Halslinie sauber setzen.</p></div>
+  <div data-reveal><h3>Nassrasur<span>mit dem Messer</span></h3><p>Die klassische Rasur für eine glatte Haut.</p></div>
+  <div data-reveal><h3>Waschen &amp; Styling<span>der letzte Schliff</span></h3><p>Damit alles sitzt, wenn du rausgehst.</p></div>
+ </div>
+ <p class="note">Preise erfährst du direkt im Salon oder am Telefon.</p>
 </div></section>
-<section><div class="wrap about">
- <div class="reveal"><div class="label">Über uns</div><h2>Sechs Tage die Woche für dich da.</h2><p>Mitten in der Karpfengasse, mitten in der Stadt. Mit fast 300 Bewertungen und einem Schnitt von 4,9 Sternen gehört der Barber Shop BC zu den beliebtesten Adressen für Männer in Biberach.</p>
-  <div class="stats"><div><b>4,9</b><span>Sterne</span></div><div><b>276</b><span>Bewertungen</span></div></div></div>
- <div class="photo reveal"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TReQF8nRrR6Zy12EBpR2k2J7F4LfVVXtPIvQ0ufKrYv4dmz8v3tgGlPJCFM5-yKzietNWMhvGAqC3qj38b5VQI4vN36iD_yvz-V1PX8wszZrH7hjLWILQiiX_eJMxfEtHbcwDX=w1000-k-no" alt="Barber Shop BC" loading="lazy"></div>
-</div></section>
-<section style="padding-top:0"><div class="wrap"><div class="label reveal">Einblicke</div><h2 class="reveal">Ein paar Eindrücke.</h2><div class="gallery"><figure class="g reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TReQF8nRrR6Zy12EBpR2k2J7F4LfVVXtPIvQ0ufKrYv4dmz8v3tgGlPJCFM5-yKzietNWMhvGAqC3qj38b5VQI4vN36iD_yvz-V1PX8wszZrH7hjLWILQiiX_eJMxfEtHbcwDX=w900-k-no" alt="Barber Shop BC Foto 1" onerror="this.parentNode.remove()"></figure><figure class="g reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RctMHuuwCArUNDVs1w58oJj507I3uxfvCsNBu_yY4AVQRqlh_49jjzVMn-_dxZT1pSRHh817qThWZPp1WxElM5wpy4gp7-xamTDvqo6yCisNs0lR3RiwURQPFGWmXSEOzgpm9M3w=w900-k-no" alt="Barber Shop BC Foto 2" onerror="this.parentNode.remove()"></figure><figure class="g reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QVQGzT2wNTWzvFVPven3xckELw7jIAURrhjsazZXlg3kWv9BlktIgWOVwFipGMHr1ULDKoLNUIcuP-bJBJ6msUPpRGIZYIh9EmHxk28PYG71PKO_txb_oMlhIRVsgr4HFhgVTZ=w900-k-no" alt="Barber Shop BC Foto 3" onerror="this.parentNode.remove()"></figure><figure class="g reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ThANI4f7Mt-DKUJhIwxXTNWsAUwLySLvQVMLH2JQQzcr_1Eu58oY-k6pZBP-GtksNt-H9YsbaZG6ZpiyyWglxC9-xe0eKxoyrkG5TZ6daLy2hOFIW4w61i3olH4rXL1BdeTotpAYX0KNEk=w900-k-no" alt="Barber Shop BC Foto 4" onerror="this.parentNode.remove()"></figure></div></div></section>
-<section class=""><div class="wrap">
- <div class="label reveal">Kundenstimmen</div>
- <h2 class="reveal">Was unsere Kunden sagen.</h2>
- <div class="voices"><div class="voice reveal"><div class="stars">★★★★★</div><h3>Top Ergebnis</h3><p>Viele Kunden fassen es kurz: top Schnitt, gerne wieder.</p></div><div class="voice reveal"><div class="stars">★★★★★</div><h3>Lockere Atmosphäre</h3><p>Gelobt werden das coole Team und die entspannte Stimmung im Laden.</p></div><div class="voice reveal"><div class="stars">★★★★★</div><h3>Stammkunden</h3><p>Für viele ist BC der beste Barber Shop der Stadt.</p></div></div>
- <p class="src reveal">Sinngemäße Zusammenfassung der Google-Bewertungen, Stand Dezember 2026.</p>
-</div></section>
-<section id="kontakt"><div class="wrap">
- <div class="label reveal">Kontakt & Anfahrt</div><h2 class="reveal">So finden Sie uns.</h2>
- <div class="contact">
-  <div class="info reveal">
-   <div class="line"><span>Telefon</span><a href="tel:+4973515770845">07351 5770845</a></div>
-   <div class="line"><span>Adresse</span><span style="text-align:right">Karpfengasse 6<br>88400 Biberach an der Riß</span></div>
-   <table><tr><td>Mo – Sa</td><td>9:00 – 19:00</td></tr><tr><td>So</td><td>geschlossen</td></tr></table>
-  </div>
-  <div class="map reveal"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Barber%20Shop%20BC%2C%20Karpfengasse%206%2C%2088400%20Biberach%20an%20der%20Ri%C3%9F&z=15&output=embed" title="Karte"></iframe></div>
+
+<section class="photos" id="salon" aria-label="Fotos aus dem Salon">
+ <div class="rail">
+  <figure><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TReQF8nRrR6Zy12EBpR2k2J7F4LfVVXtPIvQ0ufKrYv4dmz8v3tgGlPJCFM5-yKzietNWMhvGAqC3qj38b5VQI4vN36iD_yvz-V1PX8wszZrH7hjLWILQiiX_eJMxfEtHbcwDX=w760-k-no-rw" alt="Einblick in den Barber Shop BC"></figure>
+  <figure><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RctMHuuwCArUNDVs1w58oJj507I3uxfvCsNBu_yY4AVQRqlh_49jjzVMn-_dxZT1pSRHh817qThWZPp1WxElM5wpy4gp7-xamTDvqo6yCisNs0lR3RiwURQPFGWmXSEOzgpm9M3w=w760-k-no-rw" alt="Arbeitsplatz im Barber Shop BC"></figure>
+  <figure><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QVQGzT2wNTWzvFVPven3xckELw7jIAURrhjsazZXlg3kWv9BlktIgWOVwFipGMHr1ULDKoLNUIcuP-bJBJ6msUPpRGIZYIh9EmHxk28PYG71PKO_txb_oMlhIRVsgr4HFhgVTZ=w760-k-no-rw" alt="Detail aus dem Barber Shop BC"></figure>
+  <figure><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ThANI4f7Mt-DKUJhIwxXTNWsAUwLySLvQVMLH2JQQzcr_1Eu58oY-k6pZBP-GtksNt-H9YsbaZG6ZpiyyWglxC9-xe0eKxoyrkG5TZ6daLy2hOFIW4w61i3olH4rXL1BdeTotpAYX0KNEk=w760-k-no-rw" alt="Salon des Barber Shop BC"></figure>
+ </div>
+</section>
+
+<section class="about"><div class="w ab">
+ <img data-reveal loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TReQF8nRrR6Zy12EBpR2k2J7F4LfVVXtPIvQ0ufKrYv4dmz8v3tgGlPJCFM5-yKzietNWMhvGAqC3qj38b5VQI4vN36iD_yvz-V1PX8wszZrH7hjLWILQiiX_eJMxfEtHbcwDX=w900-h900-k-no-rw" alt="Der Barber Shop BC von innen">
+ <div data-reveal>
+  <h2 class="h2">Dein Barber in der Altstadt</h2>
+  <p>In der Karpfengasse 6, mitten in der Biberacher Altstadt, schneiden wir Haare und Bärte für die Männer aus Biberach und Umgebung. Fast 300 Bewertungen mit 4,9 Sternen sagen mehr als jeder Werbespruch.</p>
+  <p class="quote">„Beste BC barber shop“ – so fasst es einer unserer Gäste auf Google zusammen.</p>
+  <p>Komm vorbei oder ruf kurz an, dann wissen wir, dass du kommst.</p>
  </div>
 </div></section>
-<section class="final"><div class="wrap"><h2>Wir freuen uns auf Sie.</h2><a class="btn" href="tel:+4973515770845">📞 07351 5770845</a></div></section>
-<footer><div class="wrap"><span>© 2026 Barber Shop BC · Biberach an der Riß</span><span>Impressum · Datenschutz</span></div></footer>
-<div class="fab"><a href="tel:+4973515770845" style="background:var(--accent)" aria-label="Anrufen">📞</a></div>
-<script>
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-</script>
-</body></html>
+
+<section id="stimmen"><div class="w rv">
+ <div class="score" data-reveal><b>4,9</b><div class="s">★★★★★</div><small>276 Bewertungen auf Google</small></div>
+ <div class="rvl">
+  <div data-reveal><b>Top Schnitt</b><p>Viele Gäste bringen es kurz auf den Punkt: top, gerne wieder.</p></div>
+  <div data-reveal><b>Cooles Team</b><p>Gelobt werden die Jungs und die entspannte Stimmung im Laden.</p></div>
+  <div data-reveal><b>Stammkunden</b><p>Für viele ist BC die erste Adresse in Biberach.</p></div>
+ </div>
+</div></section>
+
+<section class="visit" id="besuch"><div class="w vg">
+ <div data-reveal>
+  <h2 class="h2">Besuch</h2>
+  <p class="addr">Karpfengasse 6<br>88400 Biberach an der Riß</p>
+  <p><a href="tel:+4973515770845">07351 5770845</a></p>
+  <table>
+   <tr data-day="1"><td>Montag</td><td>09:00 – 19:00</td></tr>
+   <tr data-day="2"><td>Dienstag</td><td>09:00 – 19:00</td></tr>
+   <tr data-day="3"><td>Mittwoch</td><td>09:00 – 19:00</td></tr>
+   <tr data-day="4"><td>Donnerstag</td><td>09:00 – 19:00</td></tr>
+   <tr data-day="5"><td>Freitag</td><td>09:00 – 19:00</td></tr>
+   <tr data-day="6"><td>Samstag</td><td>09:00 – 19:00</td></tr>
+   <tr data-day="0"><td>Sonntag</td><td>geschlossen</td></tr>
+  </table>
+ </div>
+ <div class="mapbox" data-map="Barber shop BC, Karpfengasse 6, 88400 Biberach an der Riß" data-reveal>
+  <div>Die Karte wird von Google Maps geladen.<br><button type="button">Karte anzeigen</button></div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="w"><span>© 2026 Barber Shop BC · Karpfengasse 6 · 88400 Biberach an der Riß</span><span><a href="#">Impressum</a> · <a href="#">Datenschutz</a></span></div></footer>
+<nav class="mob" aria-label="Schnellkontakt"><a href="tel:+4973515770845">Anrufen</a><a href="#besuch">Anfahrt</a></nav>
+<div class="draft">Entwurf von LGence</div>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
