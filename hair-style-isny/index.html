@@ -15,9 +15,10 @@
 body{margin:0;background:#fff;color:var(--ink);font:300 17px/1.7 Outfit,system-ui,sans-serif}
 a{color:inherit}img{display:block;max-width:100%}
 .w{width:min(1160px,100% - 40px);margin:auto}
+.w>*{min-width:0}
 h1,h2,h3{font-family:Syne,sans-serif;font-weight:700;line-height:1.02;margin:0;letter-spacing:-.01em}
 .k{font:600 12.5px Outfit,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--berry)}
-.draft{position:fixed;left:14px;top:14px;z-index:50;background:rgba(15,15,19,.88);color:#fff;font:500 11px Outfit,sans-serif;letter-spacing:.06em;padding:6px 12px;border-radius:99px}
+.draft{position:fixed;left:14px;bottom:66px;z-index:50;background:rgba(15,15,19,.88);color:#fff;font:500 11px Outfit,sans-serif;letter-spacing:.06em;padding:6px 12px;border-radius:99px}
 header{position:sticky;top:0;z-index:20;background:rgba(22,22,27,.97);color:#fff}
 header .w{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
 .logo{text-decoration:none;display:flex;align-items:baseline;gap:10px}
@@ -59,7 +60,7 @@ h2{font-size:clamp(36px,4.8vw,58px);margin:14px 0 18px}
 .farbe .lead{color:#bfbcc7}
 .farbe .w{display:grid;gap:40px;align-items:center}
 @media(min-width:900px){.farbe .w{grid-template-columns:1fr 1fr}}
-.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .trio img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
 .trio img:nth-child(2){margin-top:34px}
 /* Braut */
@@ -105,6 +106,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 .js [data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
 .js [data-reveal].in{opacity:1;transform:none}
 @media(max-width:600px){header .btn{display:none}.hero .w{padding:48px 0 64px}section{padding:70px 0}.stack{height:380px}.stack img:nth-child(1){height:320px}.stack img:nth-child(2){height:190px}.stack img:nth-child(3){height:150px}.stack .r{left:auto;right:0;bottom:-6px}}
+@media(min-width:900px){.draft{bottom:16px}}
 </style>
 </head>
 <body data-hours='{"2":[["09:00","18:00"]],"3":[["09:00","20:00"]],"4":[["09:00","20:00"]],"5":[["09:00","14:00"]]}'>

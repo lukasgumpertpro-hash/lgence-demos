@@ -15,10 +15,11 @@
 body{margin:0;background:var(--blush);color:var(--ink);font:400 16.5px/1.75 Mulish,system-ui,sans-serif}
 a{color:inherit}img{display:block;max-width:100%}
 .w{width:min(1140px,100% - 40px);margin:auto}
+.w>*{min-width:0}
 h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
 .k{font:700 11.5px Mulish,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold2)}
 .script{font-family:"Great Vibes",cursive;font-weight:400}
-.draft{position:fixed;left:14px;top:14px;z-index:50;background:rgba(44,27,48,.88);color:#f6ece9;font:600 11px Mulish,sans-serif;letter-spacing:.08em;padding:6px 12px;border-radius:99px}
+.draft{position:fixed;left:14px;bottom:66px;z-index:50;background:rgba(44,27,48,.88);color:#f6ece9;font:600 11px Mulish,sans-serif;letter-spacing:.08em;padding:6px 12px;border-radius:99px}
 header{position:sticky;top:0;z-index:20;background:rgba(44,27,48,.97);color:#fff}
 header .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
 .logo{text-decoration:none;display:flex;align-items:baseline;gap:8px;line-height:1}
@@ -56,7 +57,7 @@ h2 .script{color:var(--lilac);font-size:1.15em}
 .studio{background:#fff}
 .studio .w{display:grid;gap:46px;align-items:center}
 @media(min-width:900px){.studio .w{grid-template-columns:.95fr 1.05fr}}
-.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mosaic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
 .mosaic img{width:100%;object-fit:cover;border-radius:14px}
 .mosaic img:nth-child(1){aspect-ratio:1/1.25}
 .mosaic img:nth-child(2){aspect-ratio:1/1.25;margin-top:40px}
@@ -100,6 +101,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 .js [data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
 .js [data-reveal].in{opacity:1;transform:none}
 @media(max-width:600px){header .btn{display:none}.hero .w{padding:76px 0 84px}section{padding:72px 0}.logo .script{font-size:34px}}
+@media(min-width:900px){.draft{bottom:16px}}
 </style>
 </head>
 <body data-hours='{"1":[["10:00","18:00"]],"2":[["10:00","18:00"]],"3":[["17:00","19:00"]],"4":[["17:00","19:00"]],"5":[["17:00","19:00"]],"6":[["10:00","14:00"]]}'>

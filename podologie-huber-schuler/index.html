@@ -15,9 +15,10 @@
 body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.72 Karla,system-ui,sans-serif}
 a{color:inherit}
 .w{width:min(1100px,100% - 40px);margin:auto}
+.w>*{min-width:0}
 h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:500;line-height:1.15;margin:0}
 .k{font:700 12px Karla,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--sage)}
-.draft{position:fixed;left:14px;top:14px;z-index:50;background:rgba(31,42,36,.86);color:#fff;font:700 11px Karla,sans-serif;letter-spacing:.06em;padding:6px 12px;border-radius:99px}
+.draft{position:fixed;left:14px;bottom:66px;z-index:50;background:rgba(31,42,36,.86);color:#fff;font:700 11px Karla,sans-serif;letter-spacing:.06em;padding:6px 12px;border-radius:99px}
 header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
 header .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
@@ -86,6 +87,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 .js [data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
 .js [data-reveal].in{opacity:1;transform:none}
 @media(max-width:600px){header .btn{display:none}.hero .w{padding:48px 0 64px}section{padding:70px 0}.logo b{font-size:17px}}
+@media(min-width:900px){.draft{bottom:16px}}
 </style>
 </head>
 <body>
